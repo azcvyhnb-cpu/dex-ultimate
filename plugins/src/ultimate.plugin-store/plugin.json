@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "ultimate.plugin-store",
+  "name": "Plugin Store",
+  "version": "1.0.0",
+  "author": "Dex Ultimate (plugin-store)",
+  "description": "Searchable catalog of 486 Infinite Yield plugins + safe filename copy/review.",
+  "startup": false
+}

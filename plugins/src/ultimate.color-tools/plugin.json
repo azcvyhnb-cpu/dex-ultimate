@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "ultimate.color-tools",
+  "name": "Color & Contrast",
+  "version": "1.0.0",
+  "author": "Dex Ultimate (EthosDex)",
+  "description": "OKLAB/OKLCH/sRGB converter and live WCAG AA/AAA contrast checker.",
+  "startup": false
+}

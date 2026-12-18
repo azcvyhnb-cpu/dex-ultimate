@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "ultimate.uai-inspector",
+  "name": "UAI Harness",
+  "version": "1.0.0",
+  "author": "Dex Ultimate (Project UAI v4.2.2)",
+  "description": "JSON repair (fences/trailing commas/Python literals/truncation), schema validation, token estimator & tool-pair repair.",
+  "startup": false
+}

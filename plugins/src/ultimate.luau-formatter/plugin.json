@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "ultimate.luau-formatter",
+  "name": "Luau Formatter",
+  "version": "1.0.0",
+  "author": "Dex Ultimate (NewDex)",
+  "description": "Token-safe Beautify & Minify preserving strings/comments + Editor Ctrl+Alt+B action.",
+  "startup": true
+}

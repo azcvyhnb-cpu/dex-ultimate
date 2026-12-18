@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "ultimate.gotopartnext",
+  "name": "GotoNext",
+  "version": "1.0.0",
+  "author": "Dex Ultimate (gotopartnext.iy)",
+  "description": "Navigate sequentially through Parts/Models/Folders with prefix filter, delay & stop.",
+  "startup": false
+}

@@ -1,0 +1,138 @@
+{
+  "originalDexCommit": "d6286cf27c77af749ad515d517d2500330f63ff2",
+  "dexExplorerCommit": "e54f7a45352b268a3062d2334735df1e53876f0c",
+  "sourceSha256": {
+    "src/Apps/Explorer/Services/SearchBits.lua": "7c82cbd2c86a24e0cafea929f8f1ecd4e31409861fc95e49b2d91cfee31ac42e",
+    "src/Apps/Explorer/Services/SearchPostings.lua": "db45cb87a47a42ad18eb8546e71204255ea7988d00283bf78d66e372008a15ba",
+    "src/Apps/Explorer/Services/SearchSnapshot.lua": "e34980277e606d32ef692fcba967230d7826fb865f108871e5c9bb1664811de5",
+    "src/Apps/Explorer/Services/SearchResults.lua": "de770e66ab1283a48b0645e0ea33ed46c2e096209958866371e33fddeeacd018",
+    "src/Apps/Explorer/Services/SearchTreeResults.lua": "8de62a70de0a1c0b7846a4d9c4ebac190cb0d894dd25e97ea341f6b9f888cf16",
+    "src/Apps/Explorer/Services/ExplorerSearch.lua": "9a91e4e712fb49985154389cb2b83f96bd74f6140e9a354328833c9a72f8c66b",
+    "src/Shared/Lib.lua": "fbe4149b880516cc57b58dc7bbbf63f8da2db84fa6c5a0054bbbf86733a1e25d"
+  },
+  "runs": 9,
+  "measurement": "Luau CLI elapsed time for isolated search and syntax-coloring functions",
+  "search": {
+    "objects": 70001,
+    "queries": [
+      "part1201",
+      "part1202",
+      "part1203",
+      "part1204",
+      "part1205",
+      "part1206",
+      "part1207",
+      "part1208",
+      "part1209"
+    ],
+    "indexBuildIncluded": false,
+    "repeatedQueries": false
+  },
+  "repeat": {
+    "query": "part",
+    "matches": 70000,
+    "originalBatchSize": 3,
+    "currentBatchSize": 200
+  },
+  "colors": {
+    "lines": 10000,
+    "editedLine": 5,
+    "editsPerRun": 10,
+    "timeUnit": "ms per edit"
+  },
+  "measurements": {
+    "originalSearch": {
+      "medianMs": 42.92710009,
+      "samplesMs": [
+        40.769699961,
+        44.183599995,
+        36.679200013,
+        38.269700017,
+        36.44419997,
+        42.92710009,
+        52.540299948,
+        47.341799946,
+        47.383100027
+      ]
+    },
+    "currentSearch": {
+      "medianMs": 1.54940004,
+      "samplesMs": [
+        1.390599995,
+        1.738800085,
+        1.710599987,
+        1.05099997,
+        1.54940004,
+        0.955500058,
+        1.612400054,
+        0.90460002,
+        2.812199993
+      ]
+    },
+    "originalRepeat": {
+      "medianMs": 64.920533332,
+      "samplesMs": [
+        64.920533332,
+        60.140266743,
+        55.916233337,
+        57.130033267,
+        59.636866674,
+        75.244133322,
+        73.021600023,
+        73.726099993,
+        98.56579996
+      ]
+    },
+    "currentRepeat": {
+      "medianMs": 0.010280499,
+      "samplesMs": [
+        0.011638,
+        0.012901501,
+        0.010280499,
+        0.010653,
+        0.0053225,
+        0.008565499,
+        0.007617499,
+        0.009190501,
+        0.029314001
+      ]
+    },
+    "originalColors": {
+      "medianMs": 19.252379995,
+      "samplesMs": [
+        17.050719995,
+        18.050170003,
+        17.726759997,
+        19.252379995,
+        18.676730001,
+        24.375139992,
+        25.16363,
+        24.886030005,
+        29.367089993
+      ]
+    },
+    "currentColors": {
+      "medianMs": 0.002709997,
+      "samplesMs": [
+        0.002490007,
+        0.003400003,
+        0.002339995,
+        0.002709997,
+        0.002689997,
+        0.002770009,
+        0.002219994,
+        0.00301,
+        0.011600007
+      ]
+    }
+  },
+  "speedup": {
+    "search": 27.705627327852657,
+    "repeat": 6314.920446176786,
+    "colors": 7104.207124583532
+  },
+  "benchmarkRunDexExplorerCommits": {
+    "originalDex": "5fb4b5ed5d1c8eb174afdf59f0163519c501d8c0",
+    "dexExplorer": "e54f7a45352b268a3062d2334735df1e53876f0c"
+  }
+}

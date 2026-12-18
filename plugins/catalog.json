@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "count": 7,
+  "plugins": [
+    {
+      "id": "ultimate.color-tools",
+      "name": "Color & Contrast",
+      "version": "1.0.0",
+      "author": "Dex Ultimate (EthosDex)",
+      "description": "OKLAB/OKLCH/sRGB converter and live WCAG AA/AAA contrast checker.",
+      "file": "dist/ultimate.color-tools.dexplugin",
+      "sourceBytes": 24457,
+      "startup": false
+    },
+    {
+      "id": "ultimate.command-palette",
+      "name": "Command Palette",
+      "version": "1.0.0",
+      "author": "Dex Ultimate (OpenDex)",
+      "description": "Instant searchable command/app palette across all Dex modules (Ctrl+Alt+P).",
+      "file": "dist/ultimate.command-palette.dexplugin",
+      "sourceBytes": 5170,
+      "startup": true
+    },
+    {
+      "id": "ultimate.gotopartnext",
+      "name": "GotoNext",
+      "version": "1.0.0",
+      "author": "Dex Ultimate (gotopartnext.iy)",
+      "description": "Navigate sequentially through Parts/Models/Folders with prefix filter, delay & stop.",
+      "file": "dist/ultimate.gotopartnext.dexplugin",
+      "sourceBytes": 4538,
+      "startup": false
+    },
+    {
+      "id": "ultimate.luau-formatter",
+      "name": "Luau Formatter",
+      "version": "1.0.0",
+      "author": "Dex Ultimate (NewDex)",
+      "description": "Token-safe Beautify & Minify preserving strings/comments + Editor Ctrl+Alt+B action.",
+      "file": "dist/ultimate.luau-formatter.dexplugin",
+      "sourceBytes": 38251,
+      "startup": true
+    },
+    {
+      "id": "ultimate.plugin-store",
+      "name": "Plugin Store",
+      "version": "1.0.0",
+      "author": "Dex Ultimate (plugin-store)",
+      "description": "Searchable catalog of 486 Infinite Yield plugins + safe filename copy/review.",
+      "file": "dist/ultimate.plugin-store.dexplugin",
+      "sourceBytes": 35208,
+      "startup": false
+    },
+    {
+      "id": "ultimate.script-analysis",
+      "name": "Script Analysis",
+      "version": "1.0.0",
+      "author": "Dex Ultimate (OpenDex)",
+      "description": "Pure-Luau Outline, Call Graph, static Remote call scanner & layered Flowchart builder.",
+      "file": "dist/ultimate.script-analysis.dexplugin",
+      "sourceBytes": 120486,
+      "startup": true
+    },
+    {
+      "id": "ultimate.uai-inspector",
+      "name": "UAI Harness",
+      "version": "1.0.0",
+      "author": "Dex Ultimate (Project UAI v4.2.2)",
+      "description": "JSON repair (fences/trailing commas/Python literals/truncation), schema validation, token estimator & tool-pair repair.",
+      "file": "dist/ultimate.uai-inspector.dexplugin",
+      "sourceBytes": 13428,
+      "startup": false
+    }
+  ]
+}

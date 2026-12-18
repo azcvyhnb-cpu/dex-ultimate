@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "ultimate.script-analysis",
+  "name": "Script Analysis",
+  "version": "1.0.0",
+  "author": "Dex Ultimate (OpenDex)",
+  "description": "Pure-Luau Outline, Call Graph, static Remote call scanner & layered Flowchart builder.",
+  "startup": true
+}

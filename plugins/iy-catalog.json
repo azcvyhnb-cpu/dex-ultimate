@@ -1,0 +1,4889 @@
+{
+  "schema": 1,
+  "count": 486,
+  "plugins": [
+    {
+      "file": "example.iy",
+      "name": "1337 plugin xd",
+      "description": "lets u do amazing commands",
+      "commands": [],
+      "bytes": 1373,
+      "source": "plugin-store"
+    },
+    {
+      "file": "MICUP-AITool.iy",
+      "name": "[MIC-UP] AI Tool Generation",
+      "description": "AI Generated Tool",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 4765,
+      "source": "plugin-store"
+    },
+    {
+      "file": "tool.iy",
+      "name": "Activate Tool",
+      "description": "Activates tool thats in players hand (loops)",
+      "commands": [
+        "Commands",
+        "unactivate"
+      ],
+      "bytes": 899,
+      "source": "plugin-store"
+    },
+    {
+      "file": "addPlugins.iy",
+      "name": "Add Plugins",
+      "description": "Add Plugins",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 777,
+      "source": "plugin-store"
+    },
+    {
+      "file": "addallplugins.iy",
+      "name": "addallplugins",
+      "description": "",
+      "commands": [],
+      "bytes": 857,
+      "source": "plugin-store"
+    },
+    {
+      "file": "AddAllPlugs.iy",
+      "name": "AddAllPlugs",
+      "description": "",
+      "commands": [],
+      "bytes": 1773,
+      "source": "plugin-store"
+    },
+    {
+      "file": "adminguidelete.iy",
+      "name": "adminguidelete",
+      "description": "if an admin gui tries to intercept you pressing ; then this destroys it",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 994,
+      "source": "plugin-store"
+    },
+    {
+      "file": "AdonisDisabler.iy",
+      "name": "Adonis Disabler",
+      "description": "Contains disableadonis command",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 850,
+      "source": "plugin-store"
+    },
+    {
+      "file": "adonisbypass.iy",
+      "name": "adonisbypass",
+      "description": "",
+      "commands": [],
+      "bytes": 4430,
+      "source": "plugin-store"
+    },
+    {
+      "file": "AdvancedCommands.iy",
+      "name": "Advanced Commands",
+      "description": "Version 0.0.1\\nMade by WeAreRump",
+      "commands": [
+        "Commands",
+        "defaultspeed"
+      ],
+      "bytes": 749,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Weld3D.iy",
+      "name": "Advanced Welder",
+      "description": "Professional PhysicsRepRootPart welder with 3D preview and hidden velocity support.",
+      "commands": [],
+      "bytes": 34004,
+      "source": "plugin-store"
+    },
+    {
+      "file": "af2023.iy",
+      "name": "af2023",
+      "description": "",
+      "commands": [],
+      "bytes": 580,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_AI.iy",
+      "name": "AI Assistant",
+      "description": "Talk to AI models (OpenAI, Claude, Gemini, Groq, DeepSeek) inside Infinite Yield.",
+      "commands": [
+        "ai",
+        "apikey",
+        "aimodel",
+        "aiprovider",
+        "maxtokens"
+      ],
+      "bytes": 14005,
+      "source": "plugin-store"
+    },
+    {
+      "file": "simpleaimbot.iy",
+      "name": "Aimbot",
+      "description": "",
+      "commands": [
+        "Commands",
+        "setradius",
+        "stopaimbot"
+      ],
+      "bytes": 6067,
+      "source": "plugin-store"
+    },
+    {
+      "file": "akadmin.iy",
+      "name": "AK ADMIN",
+      "description": "AK ADMIN command inside Infinite Yield commands.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 479,
+      "source": "plugin-store"
+    },
+    {
+      "file": "alltools.iy",
+      "name": "All Tools",
+      "description": "This plugin will give you all of the tools in a game",
+      "commands": [],
+      "bytes": 436,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Alphabet.iy",
+      "name": "Alphabet",
+      "description": "Chat a random alphabet letter",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 735,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_Animations.iy",
+      "name": "Animation Pack Changer",
+      "description": "R15 Animation Pack Changer",
+      "commands": [],
+      "bytes": 39099,
+      "source": "plugin-store"
+    },
+    {
+      "file": "AnimationSpeed.iy",
+      "name": "Animation Speed Plugin",
+      "description": "Made by Cateh",
+      "commands": [
+        "Commands",
+        "stopanimspeed"
+      ],
+      "bytes": 989,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Animations.iy",
+      "name": "animations",
+      "description": "A cool little plugin by Lustris#4321 that changes your R15 animations C:",
+      "commands": [],
+      "bytes": 35182,
+      "source": "plugin-store"
+    },
+    {
+      "file": "antikick.iy",
+      "name": "Anti Kick",
+      "description": "Instantly rejoin if you are kicked from the game.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 831,
+      "source": "plugin-store"
+    },
+    {
+      "file": "antilag.iy",
+      "name": "Anti Lag",
+      "description": "The name says it all.",
+      "commands": [],
+      "bytes": 1568,
+      "source": "plugin-store"
+    },
+    {
+      "file": "AntiAntiEarrape.iy",
+      "name": "Anti-Anti-Earrape",
+      "description": "a graxe20 willy show",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 2062,
+      "source": "plugin-store"
+    },
+    {
+      "file": "anti-cheat-disabler.iy",
+      "name": "anti-cheat-bypass",
+      "description": "Bypass the anti cheat that prevent from you from messing with the . The cmd will be added as commands it execute on spawn if you enter bypassac.",
+      "commands": [
+        "Commands",
+        "method2"
+      ],
+      "bytes": 2070,
+      "source": "plugin-store"
+    },
+    {
+      "file": "speed_and_jump_power_anti_cheat_disabler.iy",
+      "name": "anti-cheat-bypass",
+      "description": "Bypass the walkspeed and the jump power anticheat. It is recommended to set it to run on char spawn.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1356,
+      "source": "plugin-store"
+    },
+    {
+      "file": "antiAFK.iy",
+      "name": "AntiAFK",
+      "description": "very epic",
+      "commands": [],
+      "bytes": 345,
+      "source": "plugin-store"
+    },
+    {
+      "file": "antichatlog.iy",
+      "name": "AntiAntiChatLog",
+      "description": "made by prisj",
+      "commands": [],
+      "bytes": 342,
+      "source": "plugin-store"
+    },
+    {
+      "file": "antichartp.iy",
+      "name": "anticharteleport",
+      "description": "prevents the game from teleporting your character",
+      "commands": [
+        "Commands",
+        "unanticharteleport"
+      ],
+      "bytes": 1688,
+      "source": "plugin-store"
+    },
+    {
+      "file": "anticlaim.iy",
+      "name": "anticlaim",
+      "description": "anti claim yes",
+      "commands": [],
+      "bytes": 379,
+      "source": "plugin-store"
+    },
+    {
+      "file": "anticlaim1.iy",
+      "name": "anticlaim",
+      "description": "anti claim yes",
+      "commands": [],
+      "bytes": 694,
+      "source": "plugin-store"
+    },
+    {
+      "file": "antiflingunfling.iy",
+      "name": "antiflingunfling",
+      "description": "Stops you from getting flinged from the unfling cmd",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 679,
+      "source": "plugin-store"
+    },
+    {
+      "file": "AntiKill.iy",
+      "name": "antikill",
+      "description": "If someone tries to kill you with their script with tools stops it",
+      "commands": [
+        "Commands",
+        "unantikill",
+        "tantikill"
+      ],
+      "bytes": 2731,
+      "source": "plugin-store"
+    },
+    {
+      "file": "anti_ragdoll.iy",
+      "name": "AntiRagdoll",
+      "description": "Removes your Ragdoll",
+      "commands": [],
+      "bytes": 403,
+      "source": "plugin-store"
+    },
+    {
+      "file": "antitouch.iy",
+      "name": "antitouch",
+      "description": "prevents your char from firing touch interests",
+      "commands": [
+        "Commands",
+        "unantitouch"
+      ],
+      "bytes": 1405,
+      "source": "plugin-store"
+    },
+    {
+      "file": "apparate.iy",
+      "name": "apparate",
+      "description": "",
+      "commands": [],
+      "bytes": 640,
+      "source": "plugin-store"
+    },
+    {
+      "file": "aprilfools.iy",
+      "name": "aprilfools",
+      "description": "april fools decal randomizer.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 905,
+      "source": "plugin-store"
+    },
+    {
+      "file": "armfly.iy",
+      "name": "Arm Fly",
+      "description": "fly on your arm",
+      "commands": [],
+      "bytes": 2212,
+      "source": "plugin-store"
+    },
+    {
+      "file": "AudioLogger.iy",
+      "name": "Audio Logger",
+      "description": "Logs Audio Played",
+      "commands": [],
+      "bytes": 405,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Auraic.iy",
+      "name": "Auraic",
+      "description": "",
+      "commands": [],
+      "bytes": 4178,
+      "source": "plugin-store"
+    },
+    {
+      "file": "avatar.iy",
+      "name": "Avatar Commands",
+      "description": "Commands for changing your character",
+      "commands": [
+        "Commands",
+        "noob",
+        "permnoob",
+        "oldnoob",
+        "permoldnoob",
+        "randomoutfit"
+      ],
+      "bytes": 4733,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Backpack.iy",
+      "name": "backpack",
+      "description": "backpack",
+      "commands": [],
+      "bytes": 358,
+      "source": "plugin-store"
+    },
+    {
+      "file": "BackwardsTrip.iy",
+      "name": "BackwardsTrip",
+      "description": "IAMHAVINGAHEARTATTACK",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 850,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ball.iy",
+      "name": "ball",
+      "description": "Become a ball, works in most games.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 3079,
+      "source": "plugin-store"
+    },
+    {
+      "file": "balleresp.iy",
+      "name": "Baller ESP",
+      "description": "trashy baller esp",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1856,
+      "source": "plugin-store"
+    },
+    {
+      "file": "BangTool.iy",
+      "name": "Bang Tool",
+      "description": "A clickable bang, for all your banging needs.",
+      "commands": [
+        "Commands",
+        "bangandreturntool"
+      ],
+      "bytes": 5665,
+      "source": "plugin-store"
+    },
+    {
+      "file": "bbinds.iy",
+      "name": "bbinds",
+      "description": "",
+      "commands": [],
+      "bytes": 32731,
+      "source": "plugin-store"
+    },
+    {
+      "file": "bt-cp.iy",
+      "name": "Better copy position",
+      "description": "An better alternative to copypos",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 829,
+      "source": "plugin-store"
+    },
+    {
+      "file": "BetterHop.iy",
+      "name": "Better Hop",
+      "description": "a better server hop",
+      "commands": [
+        "Commands",
+        "highhop"
+      ],
+      "bytes": 936,
+      "source": "plugin-store"
+    },
+    {
+      "file": "BN.iy",
+      "name": "Better Notifications",
+      "description": "Makes you chat a notification if you execute a command from the chat",
+      "commands": [],
+      "bytes": 1036,
+      "source": "plugin-store"
+    },
+    {
+      "file": "BetterPrintPosition.iy",
+      "name": "Better Print Position",
+      "description": "18.91, -91.91 ... MORE LIKE 18, -91",
+      "commands": [
+        "Commands",
+        "notifyroundpos"
+      ],
+      "bytes": 1627,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Better_Graphics.iy",
+      "name": "Better_Graphics",
+      "description": "",
+      "commands": [],
+      "bytes": 1265,
+      "source": "plugin-store"
+    },
+    {
+      "file": "BetterSaveGame.iy",
+      "name": "BetterSaveGame",
+      "description": "Adds the snotify command for saving the game, and making it more obvouse when it",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 3140,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Bhop.iy",
+      "name": "Bhop",
+      "description": "Thank you Thank you Thank you Thank you Thank you",
+      "commands": [
+        "Commands",
+        "unbhop"
+      ],
+      "bytes": 1469,
+      "source": "plugin-store"
+    },
+    {
+      "file": "bigsize.iy",
+      "name": "bigsize",
+      "description": "",
+      "commands": [],
+      "bytes": 1470,
+      "source": "plugin-store"
+    },
+    {
+      "file": "bbesp.iy",
+      "name": "BillBoardpartESP",
+      "description": "Partesp through BillBoardGui",
+      "commands": [
+        "Commands",
+        "unbbpartesp"
+      ],
+      "bytes": 4091,
+      "source": "plugin-store"
+    },
+    {
+      "file": "blackhole.iy",
+      "name": "BlackHole",
+      "description": "Spawns FE blackhole",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 6352,
+      "source": "plugin-store"
+    },
+    {
+      "file": "bladeball.iy",
+      "name": "bladeball",
+      "description": "Executes BladeBall Script (AutoParry, etc) | By Linix",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 52227,
+      "source": "plugin-store"
+    },
+    {
+      "file": "bams.iy",
+      "name": "Blind",
+      "description": "Plugin to annyon,blind players",
+      "commands": [
+        "Commands",
+        "unblind"
+      ],
+      "bytes": 1635,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_Blink.iy",
+      "name": "Blink",
+      "description": "Adds a blink command",
+      "commands": [
+        "Commands",
+        "unblink"
+      ],
+      "bytes": 784,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Blocktool.iy",
+      "name": "Blocktool",
+      "description": "",
+      "commands": [],
+      "bytes": 174508,
+      "source": "plugin-store"
+    },
+    {
+      "file": "bodydeletor.iy",
+      "name": "BodyDeletor",
+      "description": "Useful for Fake VR. Deletes all presents of body",
+      "commands": [
+        "Commands",
+        "norightleg",
+        "noleftleg",
+        "norightarm",
+        "noleftarm",
+        "rightHand"
+      ],
+      "bytes": 9473,
+      "source": "plugin-store"
+    },
+    {
+      "file": "BoogaX.iy",
+      "name": "BoogaX",
+      "description": "BoogaX Made by: TheRealExploiter(Unreleased)",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 451,
+      "source": "plugin-store"
+    },
+    {
+      "file": "GetBoombox.iy",
+      "name": "Boombox ID stealer 1000~",
+      "description": "eigeighuegheuhg @hxerohero",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 2447,
+      "source": "plugin-store"
+    },
+    {
+      "file": "bounce.iy",
+      "name": "bounce",
+      "description": "This plugin makes you bounce around in an invisible cage",
+      "commands": [
+        "Commands",
+        "unbounce"
+      ],
+      "bytes": 1476,
+      "source": "plugin-store"
+    },
+    {
+      "file": "brickiy.iy",
+      "name": "BrickIY",
+      "description": "made by prisj",
+      "commands": [],
+      "bytes": 120,
+      "source": "plugin-store"
+    },
+    {
+      "file": "british.iy",
+      "name": "British",
+      "description": "A plugin to british your stuff",
+      "commands": [
+        "Commands",
+        "british"
+      ],
+      "bytes": 1336,
+      "source": "plugin-store"
+    },
+    {
+      "file": "brookhaven.iy",
+      "name": "Brookhaven Commands",
+      "description": "Some simple commands that work in brookhaven. DM Minx#0005 with any issues!",
+      "commands": [
+        "Commands",
+        "brookhavenkill",
+        "brookhavenbring"
+      ],
+      "bytes": 9343,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Bt.iy",
+      "name": "Btools",
+      "description": "Btools on unanchored parts Made by Cyclically#4905",
+      "commands": [],
+      "bytes": 3817,
+      "source": "plugin-store"
+    },
+    {
+      "file": "BtoolsV2.iy",
+      "name": "BtoolsV2",
+      "description": "Loads an alternative version of btools, press N to open.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 824,
+      "source": "plugin-store"
+    },
+    {
+      "file": "bubbly.iy",
+      "name": "Bubbly",
+      "description": "Changes your R15 animation pack to bubbly",
+      "commands": [],
+      "bytes": 1438,
+      "source": "plugin-store"
+    },
+    {
+      "file": "builderchat.iy",
+      "name": "Builder man chat",
+      "description": "Fake chat as builderman",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 698,
+      "source": "plugin-store"
+    },
+    {
+      "file": "BTT.iy",
+      "name": "BuildToTroll",
+      "description": "Only work on certain build to survive games",
+      "commands": [],
+      "bytes": 369,
+      "source": "plugin-store"
+    },
+    {
+      "file": "calculator.iy",
+      "name": "calculator",
+      "description": "",
+      "commands": [],
+      "bytes": 18618,
+      "source": "plugin-store"
+    },
+    {
+      "file": "cameratools.iy",
+      "name": "cameratools",
+      "description": "",
+      "commands": [],
+      "bytes": 3654,
+      "source": "plugin-store"
+    },
+    {
+      "file": "CamMaker.iy",
+      "name": "CamMaker",
+      "description": "",
+      "commands": [],
+      "bytes": 1549,
+      "source": "plugin-store"
+    },
+    {
+      "file": "catfact.iy",
+      "name": "catfact",
+      "description": "",
+      "commands": [],
+      "bytes": 1169,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ChatBypass.iy",
+      "name": "Chat Bypass",
+      "description": "Opens a GUI to bypass chat filter",
+      "commands": [],
+      "bytes": 5044,
+      "source": "plugin-store"
+    },
+    {
+      "file": "randomchatspam.iy",
+      "name": "chat spammer",
+      "description": "for the trolls",
+      "commands": [
+        "Commands",
+        "sus2",
+        "clearchat",
+        "randspam",
+        "unrandspam",
+        "delay"
+      ],
+      "bytes": 3502,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ChatEmoji.iy",
+      "name": "ChatEmoji",
+      "description": "Loads in Edge",
+      "commands": [],
+      "bytes": 7908,
+      "source": "plugin-store"
+    },
+    {
+      "file": "chatsound.iy",
+      "name": "chatsound",
+      "description": "",
+      "commands": [],
+      "bytes": 5725,
+      "source": "plugin-store"
+    },
+    {
+      "file": "chatspy.iy",
+      "name": "ChatSpy",
+      "description": "Allows you to spy on other people",
+      "commands": [],
+      "bytes": 367,
+      "source": "plugin-store"
+    },
+    {
+      "file": "chattr.iy",
+      "name": "Chattr",
+      "description": "Changes character attribute values and types.",
+      "commands": [
+        "Commands",
+        "lsattr"
+      ],
+      "bytes": 17800,
+      "source": "plugin-store"
+    },
+    {
+      "file": "chattranslator.iy",
+      "name": "ChatTranslator By Butterfly3ffect#7960",
+      "description": "Translate chat",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 8517,
+      "source": "plugin-store"
+    },
+    {
+      "file": "checkfriend.iy",
+      "name": "Check Friend",
+      "description": "Check if somone is friend with [UserId]",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 757,
+      "source": "plugin-store"
+    },
+    {
+      "file": "checkpoint.iy",
+      "name": "Checkpoint",
+      "description": "Obby checkpoint and instant character recall with reverse animation.",
+      "commands": [
+        "Commands",
+        "cpoff",
+        "setcheckpoint",
+        "returncp",
+        "clearcp",
+        "cpbutton"
+      ],
+      "bytes": 22115,
+      "source": "plugin-store"
+    },
+    {
+      "file": "meme.iy",
+      "name": "Chr",
+      "description": "TUMMM AAAAH MY HEEED!!!! last updated: 02/04/2023",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 875,
+      "source": "plugin-store"
+    },
+    {
+      "file": "CinematicFreeCam.iy",
+      "name": "Cinematic Freecam",
+      "description": "Better version of Freecam",
+      "commands": [],
+      "bytes": 13231,
+      "source": "plugin-store"
+    },
+    {
+      "file": "clearconsole.iy",
+      "name": "Clear Console",
+      "description": "Clears Console",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1012,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_ClickDelete.iy",
+      "name": "ClickDelete",
+      "description": "Click Delete plugin by Pawel12d#0272 (Alt + Click)",
+      "commands": [
+        "Commands",
+        "unclickdelete",
+        "toggleclickdelete"
+      ],
+      "bytes": 1489,
+      "source": "plugin-store"
+    },
+    {
+      "file": "clickinspector.iy",
+      "name": "clickinspector",
+      "description": "",
+      "commands": [],
+      "bytes": 108320,
+      "source": "plugin-store"
+    },
+    {
+      "file": "clicktouch.iy",
+      "name": "clicktouch",
+      "description": "fires touch interests whom parts you click (shakespear jealous of me)",
+      "commands": [
+        "Commands",
+        "unclicktouch"
+      ],
+      "bytes": 1385,
+      "source": "plugin-store"
+    },
+    {
+      "file": "climb.iy",
+      "name": "Climb",
+      "description": "Make you climb",
+      "commands": [
+        "Commands",
+        "unclimb"
+      ],
+      "bytes": 1408,
+      "source": "plugin-store"
+    },
+    {
+      "file": "cmdBarSuggestion.iy",
+      "name": "cmdBarSuggestion",
+      "description": "suggests commands to your command bar, finite yield!",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 3753,
+      "source": "plugin-store"
+    },
+    {
+      "file": "CmdXPort.iy",
+      "name": "CmdXPort",
+      "description": "",
+      "commands": [],
+      "bytes": 8371,
+      "source": "plugin-store"
+    },
+    {
+      "file": "cname.iy",
+      "name": "cname",
+      "description": "This plugin changes the name of infinite yield",
+      "commands": [
+        "Commands",
+        "resetname"
+      ],
+      "bytes": 832,
+      "source": "plugin-store"
+    },
+    {
+      "file": "colamachine.iy",
+      "name": "Coca Cola Machine",
+      "description": "Turns you into a coca cola machine, make sure you wear the pants!",
+      "commands": [],
+      "bytes": 948,
+      "source": "plugin-store"
+    },
+    {
+      "file": "coinflip.iy",
+      "name": "Coinflip",
+      "description": "Flip a coin!",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 441,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ColorESP.iy",
+      "name": "ColorESP",
+      "description": "ESP players or all humanoids based on dominant body color.",
+      "commands": [
+        "Commands",
+        "unloadColorESP"
+      ],
+      "bytes": 8153,
+      "source": "plugin-store"
+    },
+    {
+      "file": "savelogs.iy",
+      "name": "Console logs saver",
+      "description": "Saves console logs as a file in your exploit workspace.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 2831,
+      "source": "plugin-store"
+    },
+    {
+      "file": "control.iy",
+      "name": "Control",
+      "description": "You can control people with tools",
+      "commands": [
+        "Commands",
+        "uncontrol",
+        "controllogs"
+      ],
+      "bytes": 9215,
+      "source": "plugin-store"
+    },
+    {
+      "file": "controlnpc.iy",
+      "name": "Control NPC",
+      "description": "control npc (v:",
+      "commands": [
+        "Commands",
+        "uncontrolnpc"
+      ],
+      "bytes": 1820,
+      "source": "plugin-store"
+    },
+    {
+      "file": "crash.iy",
+      "name": "Crash",
+      "description": "Crash the game",
+      "commands": [],
+      "bytes": 387,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Creatorid.iy",
+      "name": "Creator ID",
+      "description": "Change your user ID to the creator ID",
+      "commands": [],
+      "bytes": 377,
+      "source": "plugin-store"
+    },
+    {
+      "file": "creepteleport.iy",
+      "name": "Creep teleport",
+      "description": "Lets you creepily teleport to people",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 2167,
+      "source": "plugin-store"
+    },
+    {
+      "file": "cripple.iy",
+      "name": "cripple",
+      "description": "",
+      "commands": [],
+      "bytes": 415,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ChineseEspionageSocialCreditSystem.iy",
+      "name": "CSCS",
+      "description": "wassup beijing",
+      "commands": [
+        "Commands",
+        "balance",
+        "hackchina"
+      ],
+      "bytes": 3097,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ctrl_lock.iy",
+      "name": "Ctrl Lock",
+      "description": "Bind Shift Lock to Left Control",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 876,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Ctrllock.iy",
+      "name": "Ctrllock",
+      "description": "Switches Shift-Lock to the CTRL keys.",
+      "commands": [],
+      "bytes": 751,
+      "source": "plugin-store"
+    },
+    {
+      "file": "CurseEm.iy",
+      "name": "CurseEm Chat Bypass",
+      "description": "CurseEm chat bypas",
+      "commands": [],
+      "bytes": 370,
+      "source": "plugin-store"
+    },
+    {
+      "file": "customIY.iy",
+      "name": "CustomIY",
+      "description": "customize the ui",
+      "commands": [
+        "Commands",
+        "setFontFamily",
+        "setBorder",
+        "setBorderColor",
+        "textScaled",
+        "saveCustomSettings"
+      ],
+      "bytes": 6820,
+      "source": "plugin-store"
+    },
+    {
+      "file": "cutestring.iy",
+      "name": "cutestring()",
+      "description": "Chat",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 703,
+      "source": "plugin-store"
+    },
+    {
+      "file": "fuckjjsploit.iy",
+      "name": "cutestring()",
+      "description": "Chat",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 807,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Cat_dance_and_distract.iy",
+      "name": "Dance",
+      "description": "dances R6",
+      "commands": [
+        "Commands",
+        "Distract"
+      ],
+      "bytes": 801,
+      "source": "plugin-store"
+    },
+    {
+      "file": "dankfly.iy",
+      "name": "dank memes",
+      "description": "manipulate vehicles lol dab",
+      "commands": [
+        "Commands",
+        "undankfly",
+        "dankflyspeed"
+      ],
+      "bytes": 3585,
+      "source": "plugin-store"
+    },
+    {
+      "file": "DarkMarker.iy",
+      "name": "Dark Marker",
+      "description": "Made by @scriptleveling (<@293025935291187210>) on discord",
+      "commands": [
+        "Commands",
+        "unmarkdarkplayers"
+      ],
+      "bytes": 4490,
+      "source": "plugin-store"
+    },
+    {
+      "file": "denynw.iy",
+      "name": "denynw",
+      "description": "",
+      "commands": [],
+      "bytes": 17456,
+      "source": "plugin-store"
+    },
+    {
+      "file": "derender.iy",
+      "name": "Derender by Zwolf",
+      "description": "Removes someones existence from the game... does not replicate!",
+      "commands": [],
+      "bytes": 1726,
+      "source": "plugin-store"
+    },
+    {
+      "file": "CameraOcclusion.iy",
+      "name": "DevOcclusion Toggler",
+      "description": "Toggle the DevOcclusion modes.",
+      "commands": [],
+      "bytes": 675,
+      "source": "plugin-store"
+    },
+    {
+      "file": "dexre.iy",
+      "name": "Dex REContinued",
+      "description": "Launches a new DEX explorer with more features",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 550,
+      "source": "plugin-store"
+    },
+    {
+      "file": "dexplusplus.iy",
+      "name": "Dex++",
+      "description": "Adds Dex++ and Dex Stripped to Infinite Yield commands.",
+      "commands": [
+        "Commands",
+        "dexstripped"
+      ],
+      "bytes": 1110,
+      "source": "plugin-store"
+    },
+    {
+      "file": "dexrecontinued.iy",
+      "name": "DexRE",
+      "description": "Adds DexRe to Infinite Yield commands.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 613,
+      "source": "plugin-store"
+    },
+    {
+      "file": "displayNameRemover.iy",
+      "name": "displayNameRemover",
+      "description": "removes those pesky display names",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1524,
+      "source": "plugin-store"
+    },
+    {
+      "file": "dogfact.iy",
+      "name": "dogfact",
+      "description": "",
+      "commands": [],
+      "bytes": 1275,
+      "source": "plugin-store"
+    },
+    {
+      "file": "DoinYourMom.iy",
+      "name": "Doing your mom!",
+      "description": "Sings doing your mom",
+      "commands": [],
+      "bytes": 6010,
+      "source": "plugin-store"
+    },
+    {
+      "file": "donut.iy",
+      "name": "donut.lua",
+      "description": "speen donut",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1345,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Down.iy",
+      "name": "Down",
+      "description": "",
+      "commands": [],
+      "bytes": 428,
+      "source": "plugin-store"
+    },
+    {
+      "file": "iyplugindownloader.iy",
+      "name": "DownloadPlugins",
+      "description": "made by prisj",
+      "commands": [
+        "dplugin",
+        "diplugin"
+      ],
+      "bytes": 2608,
+      "source": "plugin-store"
+    },
+    {
+      "file": "draggablechat.iy",
+      "name": "Draggable Chat",
+      "description": "Credit for script Poptart#4811, Credit for plugin and idea Orion#4085",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 602,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Dropable.iy",
+      "name": "Dropable Tools",
+      "description": "",
+      "commands": [],
+      "bytes": 497,
+      "source": "plugin-store"
+    },
+    {
+      "file": "drophats.iy",
+      "name": "DrophatsP by Zwolf",
+      "description": "Drops your hats a player",
+      "commands": [],
+      "bytes": 1883,
+      "source": "plugin-store"
+    },
+    {
+      "file": "dupetools.iy",
+      "name": "dupetools",
+      "description": "",
+      "commands": [],
+      "bytes": 2067,
+      "source": "plugin-store"
+    },
+    {
+      "file": "destroyallearwax.iy",
+      "name": "EarBlaster",
+      "description": "ICANTHEAREVERYTHINGINTHEAFTERMATH",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 791,
+      "source": "plugin-store"
+    },
+    {
+      "file": "earrape.iy",
+      "name": "earrape",
+      "description": "Scripted by NoobSploit#0001",
+      "commands": [
+        "Commands",
+        "check",
+        "loopplaysounds",
+        "unloopplaysounds"
+      ],
+      "bytes": 2082,
+      "source": "plugin-store"
+    },
+    {
+      "file": "enablebackpack.iy",
+      "name": "Enable Backpack",
+      "description": "Enables backpack",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 612,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Enable_Inventory.iy",
+      "name": "Enable Inventory",
+      "description": "Enables Inventory in games that have it disabled",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 510,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Animate.iy",
+      "name": "Enable/Disable Animation",
+      "description": "Enables or disables your character animation lol.",
+      "commands": [],
+      "bytes": 588,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Nograss.iy",
+      "name": "Enchancer",
+      "description": "Enchance your gameplay graphics.",
+      "commands": [
+        "Commands",
+        "ungrass",
+        "Voxel",
+        "shadowmap",
+        "Voxel",
+        "Voxel"
+      ],
+      "bytes": 2278,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ExploiterChat.iy",
+      "name": "Encrypted Chat Users",
+      "description": "Allows you to securely chat with other users with this plugin installed.",
+      "commands": [
+        "Commands",
+        "ignoredlist",
+        "ignore",
+        "unignore",
+        "changekey",
+        "changeprefix"
+      ],
+      "bytes": 22080,
+      "source": "plugin-store"
+    },
+    {
+      "file": "energizeremade.iy",
+      "name": "Energize Remastered",
+      "description": "Energize by illremember with a new UI",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 451,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Entity.iy",
+      "name": "Entity",
+      "description": "",
+      "commands": [],
+      "bytes": 102,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ESCMDS.iy",
+      "name": "ESCMDS",
+      "description": "",
+      "commands": [],
+      "bytes": 9797,
+      "source": "plugin-store"
+    },
+    {
+      "file": "EwAdmin.iy",
+      "name": "EwAdmin",
+      "description": "",
+      "commands": [],
+      "bytes": 70,
+      "source": "plugin-store"
+    },
+    {
+      "file": "dab.iy",
+      "name": "ExamplePlugin",
+      "description": "This is a helpful template",
+      "commands": [
+        "Commands",
+        "loopdab",
+        "coords",
+        "stoploopdab",
+        "insane",
+        "zombie"
+      ],
+      "bytes": 3793,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ExecInfo.iy",
+      "name": "ExecInfo",
+      "description": "Gives information about an executor.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 4708,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ExecutorGUI.iy",
+      "name": "ExecutorGUI",
+      "description": "Opens an executor GUI and adds a URL loadstring command.",
+      "commands": [
+        "executor",
+        "closeexecutor",
+        "loadstring"
+      ],
+      "bytes": 12270,
+      "source": "plugin-store"
+    },
+    {
+      "file": "PluginExo.iy",
+      "name": "Exo Chat",
+      "description": "SYNAPSE USERS ONLY",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 663,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_F3X.iy",
+      "name": "F3X Reimplementation",
+      "description": "Adds F3X back to IY",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 458,
+      "source": "plugin-store"
+    },
+    {
+      "file": "facefuck.iy",
+      "name": "Face fuck",
+      "description": "Face fuck plugin",
+      "commands": [
+        "Commands",
+        "unfacefuck"
+      ],
+      "bytes": 2109,
+      "source": "plugin-store"
+    },
+    {
+      "file": "fact.iy",
+      "name": "fact",
+      "description": "",
+      "commands": [],
+      "bytes": 1686,
+      "source": "plugin-store"
+    },
+    {
+      "file": "BSOD_1.iy",
+      "name": "Fake BSOD : ) (command:BSOD)",
+      "description": "fake bsod, really good to troll.",
+      "commands": [],
+      "bytes": 402,
+      "source": "plugin-store"
+    },
+    {
+      "file": "NewBsod.iy",
+      "name": "Fake BSOD : ) (command:BSOD)",
+      "description": "fake bsod, really good to troll.",
+      "commands": [],
+      "bytes": 398,
+      "source": "plugin-store"
+    },
+    {
+      "file": "fakelag.iy",
+      "name": "Fake Lag",
+      "description": "Make",
+      "commands": [
+        "Commands",
+        "unfakelag"
+      ],
+      "bytes": 2421,
+      "source": "plugin-store"
+    },
+    {
+      "file": "fakeping.iy",
+      "name": "fake ping gui",
+      "description": "it chooses randomly from godlike ping, to rlly good ping, to decent ping. i cant script a choice so this is what u get",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 737,
+      "source": "plugin-store"
+    },
+    {
+      "file": "FakeChat.iy",
+      "name": "FakeChat",
+      "description": "Be able to chat as anyone.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 557,
+      "source": "plugin-store"
+    },
+    {
+      "file": "fakeinvis.iy",
+      "name": "fakeinvis",
+      "description": "",
+      "commands": [],
+      "bytes": 7210,
+      "source": "plugin-store"
+    },
+    {
+      "file": "FarhatUtility.iy",
+      "name": "FarhatUtility",
+      "description": "Advanced physics manipulation, vehicle control, replicatesignal utilities by Farhat",
+      "commands": [
+        "Commands",
+        "resetvehicle",
+        "vehiclespeed",
+        "vehicleflip",
+        "strengthen",
+        "weaken"
+      ],
+      "bytes": 75472,
+      "source": "plugin-store"
+    },
+    {
+      "file": "FEaura.iy",
+      "name": "FE aura",
+      "description": "FE aura",
+      "commands": [],
+      "bytes": 332,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_penis.iy",
+      "name": "FE penisito",
+      "description": "Makes you flying penis,Penisito [R6 only]",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 6661,
+      "source": "plugin-store"
+    },
+    {
+      "file": "godmode.iy",
+      "name": "FE ReplicateSignal Godmode",
+      "description": "Godmode using SetStateEnabled and NaN Health",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 2221,
+      "source": "plugin-store"
+    },
+    {
+      "file": "FEsnake.iy",
+      "name": "FE snake",
+      "description": "FE snake",
+      "commands": [],
+      "bytes": 336,
+      "source": "plugin-store"
+    },
+    {
+      "file": "FE_Skateboard.iy",
+      "name": "FE_Skateboard",
+      "description": "",
+      "commands": [],
+      "bytes": 107,
+      "source": "plugin-store"
+    },
+    {
+      "file": "FeatherFalling.iy",
+      "name": "Feather Falling",
+      "description": "Makes you fall more slowly",
+      "commands": [
+        "Commands",
+        "unfeatherfall",
+        "featherfallgravity",
+        "featherfallfallingpoint"
+      ],
+      "bytes": 1763,
+      "source": "plugin-store"
+    },
+    {
+      "file": "FEcircle.iy",
+      "name": "FEcircle",
+      "description": "FEcircle",
+      "commands": [],
+      "bytes": 357,
+      "source": "plugin-store"
+    },
+    {
+      "file": "feinvis.iy",
+      "name": "feinvis",
+      "description": "makes you invisible",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1731,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Punch.iy",
+      "name": "FeKill-FEpush",
+      "description": "Push the target or kill him",
+      "commands": [],
+      "bytes": 14298,
+      "source": "plugin-store"
+    },
+    {
+      "file": "fent.iy",
+      "name": "Fentanyl",
+      "description": "IY:FE stands for Infinite Yield: Fentanyl Enabled",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 2274,
+      "source": "plugin-store"
+    },
+    {
+      "file": "FEpack.iy",
+      "name": "FEpack",
+      "description": "got FEsnake, FEaura and FEcircle",
+      "commands": [
+        "Commands",
+        "FEsnake",
+        "FEaura",
+        "notify"
+      ],
+      "bytes": 1276,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Find-Places.iy",
+      "name": "Find Places",
+      "description": "Finds secret places inside the game.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 13294,
+      "source": "plugin-store"
+    },
+    {
+      "file": "flashstep.iy",
+      "name": "Flash Step Dash",
+      "description": "Press J to dash. Includes ghost trails and configurable range.",
+      "commands": [
+        "Commands",
+        "fsteprange"
+      ],
+      "bytes": 4000,
+      "source": "plugin-store"
+    },
+    {
+      "file": "flingparts.iy",
+      "name": "Fling Parts",
+      "description": "Use unanchored parts to fling people",
+      "commands": [
+        "Commands",
+        "flinghats",
+        "unflingparts",
+        "spinparts"
+      ],
+      "bytes": 11266,
+      "source": "plugin-store"
+    },
+    {
+      "file": "flingv2.iy",
+      "name": "Fling V2",
+      "description": "Flings a player without ever needing to walk past through them.",
+      "commands": [
+        "Commands",
+        "unflingv2"
+      ],
+      "bytes": 1725,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Fling_Deluxe.iy",
+      "name": "Fling_Deluxe",
+      "description": "To have a better experience using IY",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 537,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Fling_Deluxe_VersionBackUp.iy",
+      "name": "Fling_Deluxe",
+      "description": "To have a better experience using IY",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 539,
+      "source": "plugin-store"
+    },
+    {
+      "file": "flingme.iy",
+      "name": "FlingMe",
+      "description": "Fling yourself with a chosen amount of power.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1939,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Fling.iy",
+      "name": "FlingPackCustom",
+      "description": "Advanced fling bundle for IY",
+      "commands": [
+        "Commands",
+        "unffling",
+        "walkffling",
+        "unwalkffling",
+        "moveffling",
+        "unmoveffling"
+      ],
+      "bytes": 6040,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Flipper.iy",
+      "name": "Flipper",
+      "description": "Allows you to do front/backflips.",
+      "commands": [],
+      "bytes": 400,
+      "source": "plugin-store"
+    },
+    {
+      "file": "flipscreen.iy",
+      "name": "flipscreen",
+      "description": "Good Plugin For flipscreen",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1260,
+      "source": "plugin-store"
+    },
+    {
+      "file": "float.iy",
+      "name": "float",
+      "description": "",
+      "commands": [],
+      "bytes": 14957,
+      "source": "plugin-store"
+    },
+    {
+      "file": "FloatWithNoclip.iy",
+      "name": "Float With Noclip",
+      "description": "Use this noclip if you want to float",
+      "commands": [
+        "Commands",
+        "unnoclip1"
+      ],
+      "bytes": 1522,
+      "source": "plugin-store"
+    },
+    {
+      "file": "FPS_menu.iy",
+      "name": "FPS menu",
+      "description": "Opens the FPS settings menu",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 11887,
+      "source": "plugin-store"
+    },
+    {
+      "file": "FreeCam.iy",
+      "name": "FreeCam",
+      "description": "",
+      "commands": [],
+      "bytes": 13755,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_FCTP.iy",
+      "name": "Freecam Teleport",
+      "description": "Adds a teleport command for freecam",
+      "commands": [
+        "Commands",
+        "fctppos"
+      ],
+      "bytes": 1911,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Freecam2.iy",
+      "name": "Freecam2",
+      "description": "Another Version of Freecam",
+      "commands": [
+        "Commands",
+        "resetcam2"
+      ],
+      "bytes": 3267,
+      "source": "plugin-store"
+    },
+    {
+      "file": "gun.iy",
+      "name": "freegun",
+      "description": "Gives you an R6 fling gun that uses International Fedoras and Pal Hair.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 5911,
+      "source": "plugin-store"
+    },
+    {
+      "file": "fullbright.iy",
+      "name": "Full Bright",
+      "description": "Makes the game bright",
+      "commands": [],
+      "bytes": 4287,
+      "source": "plugin-store"
+    },
+    {
+      "file": "fulldark.iy",
+      "name": "fulldark",
+      "description": "Makes the map darker",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 601,
+      "source": "plugin-store"
+    },
+    {
+      "file": "FunCmds.iy",
+      "name": "Fun Commands",
+      "description": "Includes fun commands for the chat",
+      "commands": [
+        "Commands",
+        "number",
+        "diceroll",
+        "tableflip",
+        "unflip"
+      ],
+      "bytes": 2308,
+      "source": "plugin-store"
+    },
+    {
+      "file": "funfact.iy",
+      "name": "funfact",
+      "description": "",
+      "commands": [],
+      "bytes": 458,
+      "source": "plugin-store"
+    },
+    {
+      "file": "furryplayercase.iy",
+      "name": "FurriesPlayerCase",
+      "description": "made by prisj",
+      "commands": [],
+      "bytes": 737,
+      "source": "plugin-store"
+    },
+    {
+      "file": "FurrTools.iy",
+      "name": "FurrTools",
+      "description": "Client Side Tool Repo. Created by Furrtren.",
+      "commands": [
+        "Commands",
+        "boombox"
+      ],
+      "bytes": 35217,
+      "source": "plugin-store"
+    },
+    {
+      "file": "future.iy",
+      "name": "Future Lighting",
+      "description": "Lets you enable future lighting in any game",
+      "commands": [
+        "Commands",
+        "unfuturelighting"
+      ],
+      "bytes": 752,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ip.iy",
+      "name": "G.I.P.",
+      "description": "Generates random IPv4 Address",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 689,
+      "source": "plugin-store"
+    },
+    {
+      "file": "gaeware.iy",
+      "name": "gaeware",
+      "description": "Plugin that announces you\\",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 917,
+      "source": "plugin-store"
+    },
+    {
+      "file": "GearGuide.iy",
+      "name": "GearGuide",
+      "description": "Equip specific gears together: guide window with search, select all and saved sets.",
+      "commands": [
+        "Commands",
+        "eset",
+        "esadd",
+        "estoggle",
+        "esoff",
+        "esheld"
+      ],
+      "bytes": 25390,
+      "source": "plugin-store"
+    },
+    {
+      "file": "GearMenu.iy",
+      "name": "GearMenu",
+      "description": "Advanced gear holding menu with sets and settings",
+      "commands": [
+        "Commands",
+        "hold",
+        "unequip",
+        "activate",
+        "holdcount",
+        "drop"
+      ],
+      "bytes": 53021,
+      "source": "plugin-store"
+    },
+    {
+      "file": "AnimSpeed.iy",
+      "name": "general anim Speed",
+      "description": "speeds up all animations, including walking n stuff",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1101,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ghost.iy",
+      "name": "ghost",
+      "description": "",
+      "commands": [],
+      "bytes": 863,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Ghosting.iy",
+      "name": "Ghosting",
+      "description": "OoOOoOOOoooOOoOo spooky scary ghost!!1!",
+      "commands": [
+        "Commands",
+        "unghostmove",
+        "cancelghostmove"
+      ],
+      "bytes": 13542,
+      "source": "plugin-store"
+    },
+    {
+      "file": "givetools.iy",
+      "name": "Givetools",
+      "description": "Not needed",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1276,
+      "source": "plugin-store"
+    },
+    {
+      "file": "glue.iy",
+      "name": "Glue",
+      "description": "Allows you to stick to parts!",
+      "commands": [
+        "Commands",
+        "unglue"
+      ],
+      "bytes": 3021,
+      "source": "plugin-store"
+    },
+    {
+      "file": "GotoFolder.iy",
+      "name": "Goto Folder",
+      "description": "goto the folder of a part",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 596,
+      "source": "plugin-store"
+    },
+    {
+      "file": "gotopartnext.iy",
+      "name": "GotoNext",
+      "description": "Teleport sequentially to parts, models, or folders with optional prefix and delay, with break support",
+      "commands": [
+        "GotoBreak",
+        "Gotopartnext",
+        "Gotomodelnext",
+        "Gotofoldernext"
+      ],
+      "bytes": 7833,
+      "source": "user-upload"
+    },
+    {
+      "file": "GK.iy",
+      "name": "Grab Knife",
+      "description": "Grab Knife V4 imported to IY! [imported by nexus]",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 182908,
+      "source": "plugin-store"
+    },
+    {
+      "file": "graphics.iy",
+      "name": "graphics",
+      "description": "DESCRIPTION HERE",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 478,
+      "source": "plugin-store"
+    },
+    {
+      "file": "GravWalk.iy",
+      "name": "Gravity Changer",
+      "description": "Why I put a description its only me I will see that",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 4012,
+      "source": "plugin-store"
+    },
+    {
+      "file": "QueueOnTeleport.iy",
+      "name": "HandleTP",
+      "description": "IY teleport handler",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 632,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_HatHax.iy",
+      "name": "HatHax",
+      "description": "FE Hat Replication GUI",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 455,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Hatspin.iy",
+      "name": "Hatspin",
+      "description": "Spin those hats, make everyone envy you!",
+      "commands": [],
+      "bytes": 960,
+      "source": "plugin-store"
+    },
+    {
+      "file": "FunGrav.iy",
+      "name": "Have fun with gravity",
+      "description": "Have fun with unanchored parts and the gravity",
+      "commands": [
+        "Commands",
+        "gravparts",
+        "supergravparts",
+        "invertgravparts",
+        "pushparts",
+        "bombparts"
+      ],
+      "bytes": 19767,
+      "source": "plugin-store"
+    },
+    {
+      "file": "HD.iy",
+      "name": "HD Lighting",
+      "description": "Switches the game to a more refined look",
+      "commands": [],
+      "bytes": 453,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Headless2.iy",
+      "name": "Headless",
+      "description": "Go headless, why? why not. Dead man walking!",
+      "commands": [],
+      "bytes": 786,
+      "source": "plugin-store"
+    },
+    {
+      "file": "headless.iy",
+      "name": "Headless",
+      "description": "Go headless, why? why not. Dead man walking!",
+      "commands": [],
+      "bytes": 784,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Headspin.iy",
+      "name": "HeadRotation",
+      "description": "R15 Head Look-at with Raycast/Peek/Invert support",
+      "commands": [
+        "Commands",
+        "headstare",
+        "unheadlook"
+      ],
+      "bytes": 15497,
+      "source": "plugin-store"
+    },
+    {
+      "file": "healthbars.iy",
+      "name": "HealthBars",
+      "description": "show health bars.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 3995,
+      "source": "plugin-store"
+    },
+    {
+      "file": "HealthESP.iy",
+      "name": "HealthESP",
+      "description": "Highlights players based on HP and shows their actual HP above their heads.",
+      "commands": [
+        "Commands",
+        "unhesp"
+      ],
+      "bytes": 15680,
+      "source": "plugin-store"
+    },
+    {
+      "file": "heatseeker.iy",
+      "name": "HeatSeeker",
+      "description": "HeatSeeker Speed",
+      "commands": [
+        "Commands",
+        "NoHeatSeeker"
+      ],
+      "bytes": 1198,
+      "source": "plugin-store"
+    },
+    {
+      "file": "hellenkeller.iy",
+      "name": "hellenkeller",
+      "description": "hellenkeller by atomic444 on discord. its in the name",
+      "commands": [],
+      "bytes": 1655,
+      "source": "plugin-store"
+    },
+    {
+      "file": "print_hello_world.iy",
+      "name": "Hello, World!",
+      "description": "print(",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 409,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Hide.iy",
+      "name": "Hide",
+      "description": "",
+      "commands": [],
+      "bytes": 1530,
+      "source": "plugin-store"
+    },
+    {
+      "file": "hidedex.iy",
+      "name": "hidedex",
+      "description": "Hides dex explorer (needs to run dex first)",
+      "commands": [
+        "Commands",
+        "unhidedex"
+      ],
+      "bytes": 1332,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_HideGUI.iy",
+      "name": "HideIY",
+      "description": "Hide the gui",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1439,
+      "source": "plugin-store"
+    },
+    {
+      "file": "hidetags.iy",
+      "name": "hidename",
+      "description": "Hides all artificial name tags, made by bruhmoment#4917",
+      "commands": [
+        "Commands",
+        "unhidenametags",
+        "disguise",
+        "undisguise"
+      ],
+      "bytes": 3132,
+      "source": "plugin-store"
+    },
+    {
+      "file": "home_guard.iy",
+      "name": "HomeGuard",
+      "description": "sethome / home / guard - recall to a saved spot, anti-fling and respawn return.",
+      "commands": [
+        "Commands",
+        "home",
+        "guard",
+        "unguard",
+        "guardinfo"
+      ],
+      "bytes": 6935,
+      "source": "plugin-store"
+    },
+    {
+      "file": "hoverinventory.iy",
+      "name": "hover inventory",
+      "description": "hover hoverpoop inventooprytory Hover",
+      "commands": [
+        "Commands",
+        "unhoverinventory"
+      ],
+      "bytes": 3940,
+      "source": "plugin-store"
+    },
+    {
+      "file": "httpspy.iy",
+      "name": "httspy",
+      "description": "httpspy",
+      "commands": [],
+      "bytes": 2396,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_WSBP.iy",
+      "name": "humanoid changed bypass",
+      "description": "intercepts statechanged/changed connections to bypass simple anti-exploits",
+      "commands": [
+        "Commands",
+        "wbp"
+      ],
+      "bytes": 1594,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ibtools.iy",
+      "name": "ibtools",
+      "description": "loads ibtools and enables backpack",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 602,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Idle_Preventor.iy",
+      "name": "Idle_Preventor",
+      "description": "",
+      "commands": [],
+      "bytes": 3258,
+      "source": "plugin-store"
+    },
+    {
+      "file": "imitate.iy",
+      "name": "imitate",
+      "description": "",
+      "commands": [],
+      "bytes": 3505,
+      "source": "plugin-store"
+    },
+    {
+      "file": "KeepIYImproved.iy",
+      "name": "Improved IY Keep",
+      "description": "Fixes IYKeep to load when switching games from Roblox Home App.",
+      "commands": [],
+      "bytes": 1003,
+      "source": "plugin-store"
+    },
+    {
+      "file": "InfiniteJump.iy",
+      "name": "Infinite Jump",
+      "description": "An infinite jump plugin",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1075,
+      "source": "plugin-store"
+    },
+    {
+      "file": "InfiniteJumpBypass.iy",
+      "name": "Infinite Jump Bypass",
+      "description": "Bypass some anti-infinite jump games",
+      "commands": [],
+      "bytes": 382,
+      "source": "plugin-store"
+    },
+    {
+      "file": "iy_config_exporter.iy",
+      "name": "Infinite Yield Config Exporter",
+      "description": "Export/import your whole IY setup through the clipboard: settings, keybinds, aliases, event binds, waypoints, plugin files and plugin data.",
+      "commands": [
+        "Commands",
+        "cfgexport",
+        "cfgimport",
+        "cfglast"
+      ],
+      "bytes": 53932,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_FE_Hub.iy",
+      "name": "Infinite Yield FE Hub",
+      "description": "An FE version of the FD",
+      "commands": [],
+      "bytes": 416,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY.iy",
+      "name": "Infinite Yield+",
+      "description": "Adds commands that should be in IY itself",
+      "commands": [
+        "Commands",
+        "compliment",
+        "follow",
+        "unfollow",
+        "breakcam",
+        "orbit"
+      ],
+      "bytes": 23647,
+      "source": "plugin-store"
+    },
+    {
+      "file": "infinitestore.iy",
+      "name": "infinitestore",
+      "description": "",
+      "commands": [],
+      "bytes": 138,
+      "source": "plugin-store"
+    },
+    {
+      "file": "instant-prompts.iy",
+      "name": "instantprompts",
+      "description": "Alternative version of instantproximityprompts",
+      "commands": [
+        "Commands",
+        "uninstantprompts"
+      ],
+      "bytes": 1138,
+      "source": "plugin-store"
+    },
+    {
+      "file": "interactable.iy",
+      "name": "interactable objects esp",
+      "description": "cd = red, pp = green, ti = yellow, seat = light blue, unanchored = purple, no collision = brown, npc = gray",
+      "commands": [
+        "Commands",
+        "proximityesp",
+        "touchinterestesp",
+        "seatesp",
+        "nocollisionesp",
+        "npcesp"
+      ],
+      "bytes": 20074,
+      "source": "plugin-store"
+    },
+    {
+      "file": "interactesp.iy",
+      "name": "interactable objects esp",
+      "description": "clickdetectors are red, proximityprompts are green.",
+      "commands": [
+        "Commands",
+        "proximityesp",
+        "unclickdetectoresp",
+        "unproximityesp"
+      ],
+      "bytes": 2576,
+      "source": "plugin-store"
+    },
+    {
+      "file": "invisgod.iy",
+      "name": "invisgod",
+      "description": "make you invisible but god",
+      "commands": [],
+      "bytes": 357,
+      "source": "plugin-store"
+    },
+    {
+      "file": "InvisFling.iy",
+      "name": "Invisible Fling",
+      "description": "Fling people around whilst invisible",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 457,
+      "source": "plugin-store"
+    },
+    {
+      "file": "inviteme.iy",
+      "name": "inviteme",
+      "description": "",
+      "commands": [],
+      "bytes": 410,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IYCoverUp.iy",
+      "name": "IY Cover Up",
+      "description": "Hides your lil circle that says IY (pair with",
+      "commands": [],
+      "bytes": 321,
+      "source": "plugin-store"
+    },
+    {
+      "file": "pluginstore2.iy",
+      "name": "Iy store remake",
+      "description": "Browse plugins in a UI",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 865,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IYAI.iy",
+      "name": "IYAI",
+      "description": "",
+      "commands": [],
+      "bytes": 1135,
+      "source": "plugin-store"
+    },
+    {
+      "file": "iychat.iy",
+      "name": "IYChat",
+      "description": "Allows you to securely chat with other users with this plugin installed. Made by Tohru~ (トール )#0001",
+      "commands": [
+        "Commands",
+        "iychatusers",
+        "iychatlogs",
+        "dm",
+        "iyusers"
+      ],
+      "bytes": 17746,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IYfix.iy",
+      "name": "IYfix",
+      "description": "A few tweaks and fixes for Infinite Yield. By Farhat",
+      "commands": [],
+      "bytes": 584,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Jerk.iy",
+      "name": "Jerk Off!",
+      "description": "",
+      "commands": [
+        "Commands",
+        "unjerk"
+      ],
+      "bytes": 1892,
+      "source": "plugin-store"
+    },
+    {
+      "file": "jiggle.iy",
+      "name": "jiggle",
+      "description": "",
+      "commands": [],
+      "bytes": 8405,
+      "source": "plugin-store"
+    },
+    {
+      "file": "jobid.iy",
+      "name": "jobid",
+      "description": "This plugin lets you join and copy jobid",
+      "commands": [
+        "Commands",
+        "copyjobid"
+      ],
+      "bytes": 1516,
+      "source": "plugin-store"
+    },
+    {
+      "file": "JLL.iy",
+      "name": "Join / Leave logs",
+      "description": "Read the title",
+      "commands": [
+        "Commands",
+        "jllchangelogs"
+      ],
+      "bytes": 14105,
+      "source": "plugin-store"
+    },
+    {
+      "file": "JoinLink.iy",
+      "name": "Join Link",
+      "description": "Copies the roblox join link to the clipboard",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 744,
+      "source": "plugin-store"
+    },
+    {
+      "file": "login_alertsiy.iy",
+      "name": "Join/Leave logs",
+      "description": "Logs players that join and leave",
+      "commands": [
+        "Commands",
+        "unlog",
+        "jllogs"
+      ],
+      "bytes": 7567,
+      "source": "plugin-store"
+    },
+    {
+      "file": "joincmds.iy",
+      "name": "JoinCmds",
+      "description": "adds automation to cmd execution. tip: add nearest to the plrcollide command to select the player you touched",
+      "commands": [
+        "Commands",
+        "joincmds",
+        "addjoincmd",
+        "clearjoincmds",
+        "plrcollide",
+        "collidecooldown"
+      ],
+      "bytes": 5609,
+      "source": "plugin-store"
+    },
+    {
+      "file": "joinjobid.iy",
+      "name": "joinjobid",
+      "description": "",
+      "commands": [],
+      "bytes": 668,
+      "source": "plugin-store"
+    },
+    {
+      "file": "NinjaLegends.iy",
+      "name": "Jxnt",
+      "description": "Simply opens Jxnt",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 510,
+      "source": "plugin-store"
+    },
+    {
+      "file": "YouShouldKickYourSelfNOW.iy",
+      "name": "KickSelf",
+      "description": "kicks yourself",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 398,
+      "source": "plugin-store"
+    },
+    {
+      "file": "hug.iy",
+      "name": "Kill",
+      "description": "Kill Kill2",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 2290,
+      "source": "plugin-store"
+    },
+    {
+      "file": "kill_logs.iy",
+      "name": "Kill Logs",
+      "description": "Logs when a player dies.",
+      "commands": [],
+      "bytes": 6204,
+      "source": "plugin-store"
+    },
+    {
+      "file": "jewconquest1.iy",
+      "name": "kill the jews with pew pew",
+      "description": "made by bob company",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 11200,
+      "source": "plugin-store"
+    },
+    {
+      "file": "killiy.iy",
+      "name": "killiy",
+      "description": "",
+      "commands": [],
+      "bytes": 4347,
+      "source": "plugin-store"
+    },
+    {
+      "file": "killsounds.iy",
+      "name": "killsounds",
+      "description": "kills the roblox sounds",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 678,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Kommander.iy",
+      "name": "Kommander",
+      "description": "Gives you the command line from the Developer Console, which executes with loadstring. It behaves like the server-side Command Line.\\nRun ;inject true to enable it. Use an event bi",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 5349,
+      "source": "plugin-store"
+    },
+    {
+      "file": "korehub.iy",
+      "name": "Kore Hub",
+      "description": "Kore Hub V1 on an infinite yield plugin",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 505,
+      "source": "plugin-store"
+    },
+    {
+      "file": "lag.iy",
+      "name": "lag a server",
+      "description": "just lags a server",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 688,
+      "source": "plugin-store"
+    },
+    {
+      "file": "PL_lagswitch.iy",
+      "name": "lagswitch",
+      "description": "A lagswitch",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 688,
+      "source": "plugin-store"
+    },
+    {
+      "file": "lagswitch.iy",
+      "name": "lagswitch",
+      "description": "A lagswitch",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1061,
+      "source": "plugin-store"
+    },
+    {
+      "file": "LastServer.iy",
+      "name": "LastServer",
+      "description": "Join the previous server you were in",
+      "commands": [],
+      "bytes": 1176,
+      "source": "plugin-store"
+    },
+    {
+      "file": "leetstring.iy",
+      "name": "leetstring()",
+      "description": "Chat",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 786,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ClickDelete.iy",
+      "name": "LeftCTRL + Click delete",
+      "description": "Delete parts without btools.",
+      "commands": [],
+      "bytes": 939,
+      "source": "plugin-store"
+    },
+    {
+      "file": "levi.iy",
+      "name": "Levitation",
+      "description": "A cool little plugin edit by Amokah#6969 original by Lustris#4321 that changes your R15 animation C:",
+      "commands": [],
+      "bytes": 1559,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Lighting.iy",
+      "name": "Lighting+",
+      "description": "More lighting parameter",
+      "commands": [
+        "Commands",
+        "disablegs",
+        "exposurecompensation",
+        "geographiclatitude",
+        "enableoutlines",
+        "disableoutlines"
+      ],
+      "bytes": 11303,
+      "source": "plugin-store"
+    },
+    {
+      "file": "LoadLink.iy",
+      "name": "Load Link/String",
+      "description": "Use Loadstring:)",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 885,
+      "source": "plugin-store"
+    },
+    {
+      "file": "mfly.iy",
+      "name": "M-Fly V1",
+      "description": "A simple minecraft fly made by z4neC0des / Z4ne",
+      "commands": [
+        "Commands",
+        "unmfly",
+        "mspeed"
+      ],
+      "bytes": 13640,
+      "source": "plugin-store"
+    },
+    {
+      "file": "marble.iy",
+      "name": "Marble",
+      "description": "Turn into a marble lmao",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 3055,
+      "source": "plugin-store"
+    },
+    {
+      "file": "crosshair.iy",
+      "name": "Mazin Crosshair",
+      "description": "crosshair that go brrr and lgbt",
+      "commands": [
+        "Commands",
+        "mazincrosshairwithcursor"
+      ],
+      "bytes": 1044,
+      "source": "plugin-store"
+    },
+    {
+      "file": "meow.iy",
+      "name": "meow",
+      "description": "",
+      "commands": [],
+      "bytes": 1579,
+      "source": "plugin-store"
+    },
+    {
+      "file": "MeshesGUITroller.iy",
+      "name": "Meshes Troller",
+      "description": "Opens a GUI, troll with unanchored",
+      "commands": [],
+      "bytes": 385,
+      "source": "plugin-store"
+    },
+    {
+      "file": "metahook.iy",
+      "name": "metahook",
+      "description": "",
+      "commands": [],
+      "bytes": 967,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Meter.iy",
+      "name": "Meter",
+      "description": "Send a percentage meter for players in chat.",
+      "commands": [
+        "Commands",
+        "metermin",
+        "metermax",
+        "meter"
+      ],
+      "bytes": 2085,
+      "source": "plugin-store"
+    },
+    {
+      "file": "mfreecam.iy",
+      "name": "mfreecam",
+      "description": "",
+      "commands": [],
+      "bytes": 13258,
+      "source": "plugin-store"
+    },
+    {
+      "file": "minigun.iy",
+      "name": "minigun",
+      "description": "Fires hotbar slots 1-0 in order with a fixed delay between each.",
+      "commands": [
+        "Commands",
+        "minigunstop",
+        "minigunrefresh",
+        "minigunstatus"
+      ],
+      "bytes": 9691,
+      "source": "plugin-store"
+    },
+    {
+      "file": "modelesp.iy",
+      "name": "modelesp",
+      "description": "",
+      "commands": [],
+      "bytes": 10339,
+      "source": "plugin-store"
+    },
+    {
+      "file": "MOMENTUM.iy",
+      "name": "MOMENTUM",
+      "description": "Elite Movement System By atomic444 On Discord",
+      "commands": [],
+      "bytes": 12057,
+      "source": "plugin-store"
+    },
+    {
+      "file": "moreCmds.iy",
+      "name": "moreCmds",
+      "description": "",
+      "commands": [
+        "emote",
+        "tpose",
+        "untpose",
+        "blockreach",
+        "loadstring",
+        "qlog"
+      ],
+      "bytes": 16076,
+      "source": "plugin-store"
+    },
+    {
+      "file": "moreCommands.iy",
+      "name": "moreCommands",
+      "description": "",
+      "commands": [],
+      "bytes": 9826,
+      "source": "plugin-store"
+    },
+    {
+      "file": "morenotify.iy",
+      "name": "morenotify",
+      "description": "",
+      "commands": [],
+      "bytes": 1793,
+      "source": "plugin-store"
+    },
+    {
+      "file": "moresex.iy",
+      "name": "moresex",
+      "description": "",
+      "commands": [],
+      "bytes": 2981,
+      "source": "plugin-store"
+    },
+    {
+      "file": "MorseCode.iy",
+      "name": "Morse Code Translator",
+      "description": "Encode messages into Morse code and decode Morse code via notifications.",
+      "commands": [
+        "Commands",
+        "unmorse"
+      ],
+      "bytes": 2492,
+      "source": "plugin-store"
+    },
+    {
+      "file": "mousetarget.iy",
+      "name": "Mouse Target",
+      "description": "Shows mouse target",
+      "commands": [],
+      "bytes": 2010,
+      "source": "plugin-store"
+    },
+    {
+      "file": "mousetools.iy",
+      "name": "Mouse Tools",
+      "description": "Adds various commands for modifying the in game mouse or restoring it to Roblox defaults.",
+      "commands": [
+        "Commands",
+        "unlockcursor",
+        "lockcursor",
+        "defaultcursor",
+        "gamecursor"
+      ],
+      "bytes": 3173,
+      "source": "plugin-store"
+    },
+    {
+      "file": "MouseNetwork.iy",
+      "name": "MouseNetwork",
+      "description": "it make follow un anchored part to ur mouse",
+      "commands": [
+        "Commands",
+        "unfollowmouse"
+      ],
+      "bytes": 1467,
+      "source": "plugin-store"
+    },
+    {
+      "file": "mousetptween.iy",
+      "name": "mousetptween",
+      "description": "",
+      "commands": [],
+      "bytes": 924,
+      "source": "plugin-store"
+    },
+    {
+      "file": "movable.iy",
+      "name": "movable",
+      "description": "shows objects in the game you can move",
+      "commands": [
+        "Commands",
+        "movableradius",
+        "unmovable",
+        "movablelist"
+      ],
+      "bytes": 8144,
+      "source": "plugin-store"
+    },
+    {
+      "file": "MultiSkid.iy",
+      "name": "MultiSkid",
+      "description": "A collection of scripts for varying ROBLOX games.",
+      "commands": [
+        "Commands",
+        "prisonlife",
+        "musclelegends",
+        "beeswarmsim",
+        "petsimx",
+        "mm2"
+      ],
+      "bytes": 4199,
+      "source": "plugin-store"
+    },
+    {
+      "file": "lofimusic.iy",
+      "name": "MUSIC GUI",
+      "description": "load gui play epic music",
+      "commands": [],
+      "bytes": 367,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Music.iy",
+      "name": "Music Player",
+      "description": "Script by Rasyid Rafi",
+      "commands": [
+        "Commands",
+        "unloop",
+        "play",
+        "stop",
+        "mvolume",
+        "playbackspeed"
+      ],
+      "bytes": 3073,
+      "source": "plugin-store"
+    },
+    {
+      "file": "MusicTimeML.iy",
+      "name": "MusicTimeML",
+      "description": "",
+      "commands": [],
+      "bytes": 10126,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Namecolor.iy",
+      "name": "Namecolor",
+      "description": "Changes name color",
+      "commands": [],
+      "bytes": 370,
+      "source": "plugin-store"
+    },
+    {
+      "file": "nanfling.iy",
+      "name": "NaN Fling",
+      "description": "Fling players using nan fling",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 2024,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Netless.iy",
+      "name": "Netless",
+      "description": "",
+      "commands": [],
+      "bytes": 1039,
+      "source": "plugin-store"
+    },
+    {
+      "file": "newdex.iy",
+      "name": "newdex",
+      "description": "",
+      "commands": [],
+      "bytes": 415,
+      "source": "plugin-store"
+    },
+    {
+      "file": "nightvision.iy",
+      "name": "NightVision",
+      "description": "Player highlighting with distance tracking",
+      "commands": [],
+      "bytes": 9166,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Ninja_Legends_Best_Free_Hack.iy",
+      "name": "Ninja Legends Best Free Hack",
+      "description": "Best Ninja Free Legends Hack",
+      "commands": [],
+      "bytes": 449,
+      "source": "plugin-store"
+    },
+    {
+      "file": "noc.iy",
+      "name": "No cooldown",
+      "description": "Removes cooldown (universal)",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 462,
+      "source": "plugin-store"
+    },
+    {
+      "file": "noroot.iy",
+      "name": "noroot",
+      "description": "Destroys your humanoidrootpart",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 771,
+      "source": "plugin-store"
+    },
+    {
+      "file": "notifs.iy",
+      "name": "Notifications",
+      "description": "Toggles notifications",
+      "commands": [],
+      "bytes": 792,
+      "source": "plugin-store"
+    },
+    {
+      "file": "notify.iy",
+      "name": "notify",
+      "description": "",
+      "commands": [],
+      "bytes": 133,
+      "source": "plugin-store"
+    },
+    {
+      "file": "npc_control_v1.1.iy",
+      "name": "NPC Controller",
+      "description": "Advanced NPC Control",
+      "commands": [
+        "npcpath",
+        "controlnpcmode",
+        "controlnpc",
+        "ridenpc",
+        "uncontrolnpc",
+        "npcflingmode"
+      ],
+      "bytes": 10700,
+      "source": "plugin-store"
+    },
+    {
+      "file": "NpcHitbox.iy",
+      "name": "NPC Hitbox",
+      "description": "Increases all NPCs hitbox size",
+      "commands": [],
+      "bytes": 7184,
+      "source": "plugin-store"
+    },
+    {
+      "file": "NsfwR6.iy",
+      "name": "NSFW",
+      "description": "Made by Bloxxy213 on Infinite Yiff lolololololololo",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 4399,
+      "source": "plugin-store"
+    },
+    {
+      "file": "olddex.iy",
+      "name": "olddex",
+      "description": "",
+      "commands": [],
+      "bytes": 888,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Orbit.iy",
+      "name": "Orbit",
+      "description": "",
+      "commands": [],
+      "bytes": 3448,
+      "source": "plugin-store"
+    },
+    {
+      "file": "OwlHub.iy",
+      "name": "OwlHub",
+      "description": "Dont wanna seperate owl hub and infinite yield",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 493,
+      "source": "plugin-store"
+    },
+    {
+      "file": "partflashback.iy",
+      "name": "Part Flashback",
+      "description": "Creates a part that you can teleport to",
+      "commands": [],
+      "bytes": 1175,
+      "source": "plugin-store"
+    },
+    {
+      "file": "partespcolor.iy",
+      "name": "PartESPColor",
+      "description": "Per-part and global colours for partesp highlights.",
+      "commands": [
+        "Commands",
+        "unpartespcolor"
+      ],
+      "bytes": 7343,
+      "source": "plugin-store"
+    },
+    {
+      "file": "pathbuilder.iy",
+      "name": "PathBuilder",
+      "description": "Creates a black path under your feet as you walk. Path pieces disappear after 5 seconds.",
+      "commands": [
+        "Commands",
+        "nopath"
+      ],
+      "bytes": 3231,
+      "source": "plugin-store"
+    },
+    {
+      "file": "pathfindingpart.iy",
+      "name": "Pathfinding",
+      "description": "Can be used to create paths for a walkbot or walk to paths or nearest player.",
+      "commands": [
+        "Commands",
+        "pfpos",
+        "pflist",
+        "markpos",
+        "pfpart",
+        "savelist"
+      ],
+      "bytes": 9153,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Pgoto.iy",
+      "name": "PGoto",
+      "description": "goto through ProximityPrompt",
+      "commands": [
+        "Commands",
+        "unpgoto"
+      ],
+      "bytes": 3865,
+      "source": "plugin-store"
+    },
+    {
+      "file": "physicgun.iy",
+      "name": "Physic Gun",
+      "description": "Give you PhysicGun",
+      "commands": [],
+      "bytes": 382,
+      "source": "plugin-store"
+    },
+    {
+      "file": "PhysicgunV2.iy",
+      "name": "Physic gun v2",
+      "description": "give you physicgun as a tool",
+      "commands": [],
+      "bytes": 381,
+      "source": "plugin-store"
+    },
+    {
+      "file": "aimbot.iy",
+      "name": "Physic gun v2",
+      "description": "gives you an aimlock gui",
+      "commands": [],
+      "bytes": 373,
+      "source": "plugin-store"
+    },
+    {
+      "file": "pi.iy",
+      "name": "pi",
+      "description": "prints pi",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1462,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Pinnochio.iy",
+      "name": "Pinocchio",
+      "description": "Grows a player",
+      "commands": [
+        "Commands",
+        "removelie",
+        "clearlies",
+        "pinocchio",
+        "unpinocchio"
+      ],
+      "bytes": 5148,
+      "source": "plugin-store"
+    },
+    {
+      "file": "pivotgoto.iy",
+      "name": "pivot goto",
+      "description": "there",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1225,
+      "source": "plugin-store"
+    },
+    {
+      "file": "emote.iy",
+      "name": "playemote",
+      "description": "This plugin lets you do /e emotes without chat",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 490,
+      "source": "plugin-store"
+    },
+    {
+      "file": "playercollision.iy",
+      "name": "playercollision",
+      "description": "",
+      "commands": [],
+      "bytes": 5237,
+      "source": "plugin-store"
+    },
+    {
+      "file": "playertpgui.iy",
+      "name": "PlayerTPGUI",
+      "description": "Teleport to any player using a GUI with avatars, search, sort, and quick history.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 12005,
+      "source": "plugin-store"
+    },
+    {
+      "file": "plugininfo.iy",
+      "name": "plugininfo",
+      "description": "Displays information about your plugin usage.",
+      "commands": [],
+      "bytes": 1184,
+      "source": "plugin-store"
+    },
+    {
+      "file": "pluginstore.iy",
+      "name": "PluginStore",
+      "description": "Browse and install plugins from the plugin store.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 17597,
+      "source": "plugin-store"
+    },
+    {
+      "file": "pluginwrap.iy",
+      "name": "pluginwrap",
+      "description": "",
+      "commands": [],
+      "bytes": 961,
+      "source": "plugin-store"
+    },
+    {
+      "file": "posorbit.iy",
+      "name": "PositionOrbit",
+      "description": "Orbit your character around a fixed world position, facing the orbit point or the path.",
+      "commands": [
+        "Commands",
+        "orbitposface",
+        "unposorbit"
+      ],
+      "bytes": 5249,
+      "source": "plugin-store"
+    },
+    {
+      "file": "pov.iy",
+      "name": "POV",
+      "description": "Let",
+      "commands": [
+        "Commands",
+        "unpov"
+      ],
+      "bytes": 1890,
+      "source": "plugin-store"
+    },
+    {
+      "file": "PP.iy",
+      "name": "PP",
+      "description": "9 international fedoras for max length",
+      "commands": [],
+      "bytes": 253239,
+      "source": "plugin-store"
+    },
+    {
+      "file": "PPgoto.iy",
+      "name": "PPGoto",
+      "description": "goto through ProximityPrompt",
+      "commands": [
+        "Commands",
+        "unppgoto"
+      ],
+      "bytes": 3871,
+      "source": "plugin-store"
+    },
+    {
+      "file": "prediction.iy",
+      "name": "Prediction",
+      "description": "Add back the super hot autocomplete from version 5.3.2",
+      "commands": [],
+      "bytes": 3666,
+      "source": "plugin-store"
+    },
+    {
+      "file": "prideYield.iy",
+      "name": "prideYield",
+      "description": "shows your support in iy",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1416,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Print_coords.iy",
+      "name": "Print Coordinates",
+      "description": "Print coordinates.",
+      "commands": [],
+      "bytes": 472,
+      "source": "plugin-store"
+    },
+    {
+      "file": "PrisonLife_1.iy",
+      "name": "Prison Life Gui",
+      "description": "Prison life gui :D",
+      "commands": [],
+      "bytes": 431,
+      "source": "plugin-store"
+    },
+    {
+      "file": "PrisonLifeHax.iy",
+      "name": "Prison Life Hax",
+      "description": "GUI not owned by me, all of the credits go to the owners",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 10465,
+      "source": "plugin-store"
+    },
+    {
+      "file": "prisonlife.iy",
+      "name": "prisonlife",
+      "description": "",
+      "commands": [],
+      "bytes": 13565,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ProductExploiter.iy",
+      "name": "Product Exploiter",
+      "description": "Developer Product & GamePass fake purchase signal tool + scanner.",
+      "commands": [
+        "Commands",
+        "buyproduct",
+        "buyallproducts",
+        "productinfo"
+      ],
+      "bytes": 7042,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ProjectUAI.iy",
+      "name": "ProjectUAI",
+      "description": "A universal roblox AI agent client",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 831,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ProximityPrompts.iy",
+      "name": "ProximityPrompts",
+      "description": "Disable or enable ProximityPrompts in the game.",
+      "commands": [
+        "Commands",
+        "enableProximityPrompts"
+      ],
+      "bytes": 2658,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Fling2.iy",
+      "name": "punch",
+      "description": "R6 Only",
+      "commands": [],
+      "bytes": 368,
+      "source": "plugin-store"
+    },
+    {
+      "file": "punchfling.iy",
+      "name": "Punch Fling",
+      "description": "Punch people to fling them!",
+      "commands": [],
+      "bytes": 492,
+      "source": "plugin-store"
+    },
+    {
+      "file": "PVP_Handler.iy",
+      "name": "PVP Handler",
+      "description": "Boost your Infinite Yield with PVP useful commands",
+      "commands": [
+        "LineEsp",
+        "SetLineEspColor",
+        "Aimbot",
+        "PlayerAimbot"
+      ],
+      "bytes": 4690,
+      "source": "plugin-store"
+    },
+    {
+      "file": "quickbar.iy",
+      "name": "quickbar",
+      "description": "",
+      "commands": [],
+      "bytes": 10824,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_Anims.iy",
+      "name": "R15 Animation",
+      "description": "change animation pack",
+      "commands": [
+        "Commands",
+        "anim_bubbly",
+        "anim_cartoony",
+        "anim_confident",
+        "anim_cowboy",
+        "anim_default"
+      ],
+      "bytes": 29664,
+      "source": "plugin-store"
+    },
+    {
+      "file": "emotes.iy",
+      "name": "R15 EMOTES",
+      "description": "BOTTOM TEXT",
+      "commands": [
+        "e_",
+        "Commands",
+        "e_paninidance",
+        "e_holidaydance",
+        "e_rodeodance",
+        "e_oldtownroad"
+      ],
+      "bytes": 32149,
+      "source": "plugin-store"
+    },
+    {
+      "file": "r6.iy",
+      "name": "r6",
+      "description": "Transforms a r15 character to a r6 like character which supports r6 stuff, made by misrepresenting#4917",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 551,
+      "source": "plugin-store"
+    },
+    {
+      "file": "randomchattingthing.iy",
+      "name": "random chatting tool",
+      "description": "idk??",
+      "commands": [
+        "Commands",
+        "randomquote",
+        "ishowspeedwhogonstopme"
+      ],
+      "bytes": 4277,
+      "source": "plugin-store"
+    },
+    {
+      "file": "joinrandomplace.iy",
+      "name": "Random place generator",
+      "description": "join random place",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 824,
+      "source": "plugin-store"
+    },
+    {
+      "file": "rap.iy",
+      "name": "RAP calculator",
+      "description": "Tells a player RAP",
+      "commands": [],
+      "bytes": 1449,
+      "source": "plugin-store"
+    },
+    {
+      "file": "relight.iy",
+      "name": "Re:Light",
+      "description": "The power to save and load graphics.",
+      "commands": [
+        "Commands",
+        "loadgraphics"
+      ],
+      "bytes": 5417,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_Reach.iy",
+      "name": "Reach Command",
+      "description": "Literally just adds the reach command from Shattervast.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1557,
+      "source": "plugin-store"
+    },
+    {
+      "file": "rerespawn.iy",
+      "name": "reanimate respawn",
+      "description": "respawns with reanimate",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1167,
+      "source": "plugin-store"
+    },
+    {
+      "file": "reanimate.iy",
+      "name": "ReAnimation",
+      "description": "Re-Animate Your Dead Parts",
+      "commands": [],
+      "bytes": 394,
+      "source": "plugin-store"
+    },
+    {
+      "file": "reJB.iy",
+      "name": "ReJailbreak 1.0",
+      "description": "Commands for Jailbreak!",
+      "commands": [
+        "Commands",
+        "garage",
+        "tp",
+        "goto",
+        "guns",
+        "jail"
+      ],
+      "bytes": 12398,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Reload.iy",
+      "name": "ReloadIY",
+      "description": "Reloads IY",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 958,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Unload.iy",
+      "name": "ReloadIY",
+      "description": "Removes IY from your game",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 617,
+      "source": "plugin-store"
+    },
+    {
+      "file": "remoteUtilities.iy",
+      "name": "Remote Utilities",
+      "description": "made by xyz",
+      "commands": [
+        "Commands",
+        "fireAllRemotes",
+        "listRemotes",
+        "loopRemote",
+        "stopLoop",
+        "disableRemote"
+      ],
+      "bytes": 7087,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Remotespy.iy",
+      "name": "RemoteSpy",
+      "description": "credit goes to Vaeb",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 6306,
+      "source": "plugin-store"
+    },
+    {
+      "file": "RemoveLighting.iy",
+      "name": "Remove All Lightings",
+      "description": "Suggested by @Agnt",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 704,
+      "source": "plugin-store"
+    },
+    {
+      "file": "RemoveLimbs.iy",
+      "name": "RemoveLimbs",
+      "description": "",
+      "commands": [],
+      "bytes": 1331,
+      "source": "plugin-store"
+    },
+    {
+      "file": "renameCMD.iy",
+      "name": "Rename CMDS",
+      "description": "Rename CMDS",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 840,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ReplicateAura.iy",
+      "name": "ReplicateAura",
+      "description": "+99999aura ♾️☠️",
+      "commands": [
+        "Commands",
+        "Mason67"
+      ],
+      "bytes": 2695,
+      "source": "plugin-store"
+    },
+    {
+      "file": "rewind.iy",
+      "name": "rewind",
+      "description": "it",
+      "commands": [
+        "Commands",
+        "rewindspeed"
+      ],
+      "bytes": 3821,
+      "source": "plugin-store"
+    },
+    {
+      "file": "rochanics.iy",
+      "name": "rochanics",
+      "description": "Makes black holes when u press",
+      "commands": [],
+      "bytes": 7487,
+      "source": "plugin-store"
+    },
+    {
+      "file": "emotemanager.iy",
+      "name": "Rocky",
+      "description": "Allows you add emotes to your character even if you don",
+      "commands": [
+        "Commands",
+        "delemote",
+        "clearemotes"
+      ],
+      "bytes": 3803,
+      "source": "plugin-store"
+    },
+    {
+      "file": "rpgkit.iy",
+      "name": "RPG Kit",
+      "description": "A infinite yield that will give you the ability to execute special commands.",
+      "commands": [
+        "Commands",
+        "PlayWorkspace"
+      ],
+      "bytes": 1186,
+      "source": "plugin-store"
+    },
+    {
+      "file": "savetools.iy",
+      "name": "Save Tools",
+      "description": "Get your tools back after you die",
+      "commands": [],
+      "bytes": 1252,
+      "source": "plugin-store"
+    },
+    {
+      "file": "SaveGuiPosition.iy",
+      "name": "SaveGuiPosition",
+      "description": "Save the GUI position after leaving",
+      "commands": [],
+      "bytes": 1518,
+      "source": "plugin-store"
+    },
+    {
+      "file": "SaveToolsGUI.iy",
+      "name": "SaveToolsGUI",
+      "description": "Loads a UI making it easier to save tools on death. Press H to toggle.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 569,
+      "source": "plugin-store"
+    },
+    {
+      "file": "sayfact.iy",
+      "name": "sayfact",
+      "description": "Send a random fact to the game",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 939,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Screenshake.iy",
+      "name": "ScreenShake",
+      "description": "Shakes the screen",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 2084,
+      "source": "plugin-store"
+    },
+    {
+      "file": "script.iy",
+      "name": "Script",
+      "description": "Look cool in chat B)",
+      "commands": [],
+      "bytes": 330,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Inject.iy",
+      "name": "Script Injector",
+      "description": "A customizable script injector. Replace example URLs with your own!",
+      "commands": [],
+      "bytes": 1042,
+      "source": "plugin-store"
+    },
+    {
+      "file": "scrollfix.iy",
+      "name": "scrollfix",
+      "description": "fixes IY scroll",
+      "commands": [],
+      "bytes": 1057,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ScrollZoom.iy",
+      "name": "ScrollZoom",
+      "description": "Scroll wheel camera zoom with FOV override",
+      "commands": [
+        "Commands",
+        "unzoom"
+      ],
+      "bytes": 2826,
+      "source": "plugin-store"
+    },
+    {
+      "file": "SeeTools.iy",
+      "name": "Seetools",
+      "description": "Dont forget to check the console",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 845,
+      "source": "plugin-store"
+    },
+    {
+      "file": "selffling.iy",
+      "name": "selffling",
+      "description": "normal skids fling others, i fling myself",
+      "commands": [
+        "Commands",
+        "selfthrow"
+      ],
+      "bytes": 1607,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ServerFinder.iy",
+      "name": "Server Finder Deluxe",
+      "description": "To have a better experience using IY to join public servers",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 563,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ServerFinder_VersionBackUp.iy",
+      "name": "Server Finder Deluxe",
+      "description": "To have a better experience using IY to join public servers",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 565,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_Serverhop.iy",
+      "name": "Server Hop",
+      "description": "This server will teleport to another server with the lowest ping",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1353,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_ServerRejoin.iy",
+      "name": "Server Rejoin",
+      "description": "Allows you to easily rejoin the exact server you were just in",
+      "commands": [
+        "Commands",
+        "serverrejoin",
+        "retryrejoin"
+      ],
+      "bytes": 2841,
+      "source": "plugin-store"
+    },
+    {
+      "file": "serversearcher.iy",
+      "name": "Server searcher",
+      "description": "load GUI search for server",
+      "commands": [],
+      "bytes": 28299,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Server_Hopper.iy",
+      "name": "Server_Hopper",
+      "description": "",
+      "commands": [],
+      "bytes": 35856,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ServerDirectory.iy",
+      "name": "ServerDirectory",
+      "description": "",
+      "commands": [],
+      "bytes": 21935,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ServerSide.iy",
+      "name": "ServerSide",
+      "description": "Cool checker and executor",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 488,
+      "source": "plugin-store"
+    },
+    {
+      "file": "sessions.iy",
+      "name": "Sessions",
+      "description": "More than necessary.",
+      "commands": [
+        "Commands",
+        "loadsession",
+        "delsession"
+      ],
+      "bytes": 15615,
+      "source": "plugin-store"
+    },
+    {
+      "file": "settingscount.iy",
+      "name": "SettingsCount",
+      "description": "made by prisj",
+      "commands": [],
+      "bytes": 1578,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ShaderMod.iy",
+      "name": "Shader Mod",
+      "description": "Plugin by WeAreRump",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1258,
+      "source": "plugin-store"
+    },
+    {
+      "file": "shadowchatrblx.iy",
+      "name": "ShadowChatRblx",
+      "description": "Shadow-themed global chat with GUI",
+      "commands": [
+        "shadowchat"
+      ],
+      "bytes": 6029,
+      "source": "plugin-store"
+    },
+    {
+      "file": "shake.iy",
+      "name": "shake",
+      "description": "vibrates your character",
+      "commands": [
+        "Commands",
+        "unshake"
+      ],
+      "bytes": 1256,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ShiftToSprint.iy",
+      "name": "Shift To Sprint",
+      "description": "A plugin to be able to shift to sprint at the speed you want",
+      "commands": [
+        "Commands",
+        "sprintspeed",
+        "noshifttosprint"
+      ],
+      "bytes": 2096,
+      "source": "plugin-store"
+    },
+    {
+      "file": "sprint.iy",
+      "name": "Shift To Sprint",
+      "description": "A plugin that tpwalks you when you hold shift",
+      "commands": [
+        "Commands",
+        "noshifttosprint",
+        "sprintanim"
+      ],
+      "bytes": 2698,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Lock.iy",
+      "name": "Shiftlock",
+      "description": "Enable/Disable the shiftlock",
+      "commands": [
+        "Commands",
+        "noshiftlock"
+      ],
+      "bytes": 843,
+      "source": "plugin-store"
+    },
+    {
+      "file": "showownership.iy",
+      "name": "Show Network Ownership",
+      "description": "Shows your network ownership status of parts",
+      "commands": [
+        "Commands",
+        "hideownership"
+      ],
+      "bytes": 734,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Showhealth.iy",
+      "name": "Showhealth",
+      "description": "Made by YuKii#4662",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 517,
+      "source": "plugin-store"
+    },
+    {
+      "file": "SideConsole.iy",
+      "name": "SideConsole",
+      "description": "minimized console version",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 7325,
+      "source": "plugin-store"
+    },
+    {
+      "file": "sigmasedit.iy",
+      "name": "sigma",
+      "description": "this is how alpha plays roblox",
+      "commands": [
+        "Commands",
+        "sigmathreshold",
+        "togglesigmasedit"
+      ],
+      "bytes": 8770,
+      "source": "plugin-store"
+    },
+    {
+      "file": "simpleesp.iy",
+      "name": "Simple ESP Plugin",
+      "description": "",
+      "commands": [
+        "Commands",
+        "stopesp"
+      ],
+      "bytes": 4291,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Simple_Player_TP_GUI.iy",
+      "name": "Simple Player TP GUI",
+      "description": "Opens a GUI to TP to players",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 11241,
+      "source": "plugin-store"
+    },
+    {
+      "file": "sing-1.iy",
+      "name": "SingInChat",
+      "description": "Makes you sing in the chat",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 654,
+      "source": "plugin-store"
+    },
+    {
+      "file": "smallsize.iy",
+      "name": "small size",
+      "description": "R15 small size",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1338,
+      "source": "plugin-store"
+    },
+    {
+      "file": "smallshop.iy",
+      "name": "smallest server",
+      "description": "join smallest server possible",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 910,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Sshop.iy",
+      "name": "Smart Serverhop",
+      "description": "better serverhop that joins largest available server",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 957,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Smoke.iy",
+      "name": "Smoke",
+      "description": "",
+      "commands": [],
+      "bytes": 120,
+      "source": "plugin-store"
+    },
+    {
+      "file": "soft_tp.iy",
+      "name": "Soft TP",
+      "description": "You can teleport to players with bypassing anti teleport",
+      "commands": [],
+      "bytes": 1012,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_SoundHack.iy",
+      "name": "SoundHack",
+      "description": "Allows you to experiment with sounds in Roblox",
+      "commands": [
+        "Commands",
+        "soundplay",
+        "soundstop"
+      ],
+      "bytes": 1311,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Spawnblock.iy",
+      "name": "Spawn block",
+      "description": "",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1568,
+      "source": "plugin-store"
+    },
+    {
+      "file": "SLTC.iy",
+      "name": "Spawn Location Team Changer GUI",
+      "description": "Made by Thomas_Cornez, misrepresenting",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 748,
+      "source": "plugin-store"
+    },
+    {
+      "file": "SpawnblockV2.iy",
+      "name": "spawnblock",
+      "description": "Spawn blocks",
+      "commands": [],
+      "bytes": 364,
+      "source": "plugin-store"
+    },
+    {
+      "file": "SpawnblockV3.iy",
+      "name": "spawnblock",
+      "description": "Spawn blocks",
+      "commands": [],
+      "bytes": 364,
+      "source": "plugin-store"
+    },
+    {
+      "file": "SpawnBlockV4.iy",
+      "name": "SpawnBlockV4",
+      "description": "some trick to do with drop hat",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 4035,
+      "source": "plugin-store"
+    },
+    {
+      "file": "SpawnBlockV5.iy",
+      "name": "SpawnBlockV4",
+      "description": "some trick to do with drop hat e",
+      "commands": [
+        "Commands",
+        "spawnblock",
+        "spawnblocktp",
+        "spawnhattp",
+        "spawnblock1",
+        "guisb"
+      ],
+      "bytes": 3312,
+      "source": "plugin-store"
+    },
+    {
+      "file": "spectate2.iy",
+      "name": "spectate2",
+      "description": "lets you use a spectate wheel thingie",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 5161,
+      "source": "plugin-store"
+    },
+    {
+      "file": "spectategui.iy",
+      "name": "spectategui",
+      "description": "",
+      "commands": [],
+      "bytes": 21178,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Speedometer.iy",
+      "name": "Speedometer SPS",
+      "description": "RightAlt: Toggle | RightCtrl: Close | RightClick: Reset",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 6326,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Speedometer2.iy",
+      "name": "Speedometer2",
+      "description": "oh my god! i",
+      "commands": [
+        "Commands",
+        "stopspeedometer"
+      ],
+      "bytes": 6064,
+      "source": "plugin-store"
+    },
+    {
+      "file": "SpiderFacts.iy",
+      "name": "SpiderFacts",
+      "description": "Idk i was asked to do this okay ?",
+      "commands": [
+        "Commands",
+        "spiderfact"
+      ],
+      "bytes": 836,
+      "source": "plugin-store"
+    },
+    {
+      "file": "spotify.iy",
+      "name": "spotify",
+      "description": "does basic stuff",
+      "commands": [
+        "Commands",
+        "play",
+        "pause",
+        "setspotifyvolume",
+        "next",
+        "previous"
+      ],
+      "bytes": 43147,
+      "source": "plugin-store"
+    },
+    {
+      "file": "spotify2.iy",
+      "name": "spotify",
+      "description": "does spotiy stuff",
+      "commands": [
+        "Commands",
+        "setoauth",
+        "play",
+        "pause",
+        "next",
+        "previous"
+      ],
+      "bytes": 3812,
+      "source": "plugin-store"
+    },
+    {
+      "file": "StatHighlighter.iy",
+      "name": "Stat Highlighter",
+      "description": "Scans player data/Dex for stats exceeding a specific number",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 3006,
+      "source": "plugin-store"
+    },
+    {
+      "file": "StopSound.iy",
+      "name": "StopSound",
+      "description": "Stops all sounds currently playing without muting or blocking future sounds.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1055,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Stopwatch.iy",
+      "name": "Stopwatch",
+      "description": "Simple stopwatch: sw start | stop | reset | time",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1966,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_Streamspoof.iy",
+      "name": "Stream Spoofer",
+      "description": "Stream Spoofer/Anti Report by java#5589",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 531,
+      "source": "plugin-store"
+    },
+    {
+      "file": "stretchres.iy",
+      "name": "stretchres",
+      "description": "",
+      "commands": [],
+      "bytes": 3012,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Stylz.iy",
+      "name": "Stylz FuckOver",
+      "description": "Has a couple of functions for the game Stylz Salon.",
+      "commands": [
+        "Commands",
+        "stylzkick"
+      ],
+      "bytes": 1369,
+      "source": "plugin-store"
+    },
+    {
+      "file": "swastika_chat.iy",
+      "name": "swastika",
+      "description": "chat swastika",
+      "commands": [],
+      "bytes": 353,
+      "source": "plugin-store"
+    },
+    {
+      "file": "systemchat.iy",
+      "name": "System chat",
+      "description": "Fake chat as a system",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 687,
+      "source": "plugin-store"
+    },
+    {
+      "file": "T_Pose.iy",
+      "name": "T Pose",
+      "description": "Hit that T Pose!",
+      "commands": [],
+      "bytes": 686,
+      "source": "plugin-store"
+    },
+    {
+      "file": "tag.iy",
+      "name": "Tag",
+      "description": "Adds a custom tag behind your username",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1215,
+      "source": "plugin-store"
+    },
+    {
+      "file": "tauntplus.iy",
+      "name": "Taunts",
+      "description": "Chat a random taunt, modified by VullLeader",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 2672,
+      "source": "plugin-store"
+    },
+    {
+      "file": "tel.iy",
+      "name": "Telekinesis",
+      "description": "Control Unanchored Parts",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 408,
+      "source": "plugin-store"
+    },
+    {
+      "file": "chatfiltercheck.iy",
+      "name": "Test chat filtering",
+      "description": "BOTTOM TEXT",
+      "commands": [
+        "Commands",
+        "copychatfilter"
+      ],
+      "bytes": 1033,
+      "source": "plugin-store"
+    },
+    {
+      "file": "timer_manipulation.iy",
+      "name": "Timer Manipulation",
+      "description": "Speeds up your character",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1501,
+      "source": "plugin-store"
+    },
+    {
+      "file": "toggle_chat.iy",
+      "name": "Toggle Chat Window",
+      "description": "A simple plugin to toggle the chat window on and off.",
+      "commands": [
+        "Commands",
+        "hidechat",
+        "togglechat"
+      ],
+      "bytes": 1129,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Tooltip_Fix.iy",
+      "name": "Tooltip Fix",
+      "description": "Fixes command descriptions not showing when hovering the command list.",
+      "commands": [],
+      "bytes": 8716,
+      "source": "plugin-store"
+    },
+    {
+      "file": "toolview.iy",
+      "name": "toolview",
+      "description": "view another player",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1223,
+      "source": "plugin-store"
+    },
+    {
+      "file": "tview.iy",
+      "name": "toolview",
+      "description": "prints the tools players have",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 859,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Torsoless.iy",
+      "name": "torsoless",
+      "description": "Torsoless deletes your torso. It was made by mr2meows.",
+      "commands": [],
+      "bytes": 936,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ToSpawn.iy",
+      "name": "ToSpawn",
+      "description": "Teleports you to spawn (a random one if multiple exist)",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1743,
+      "source": "plugin-store"
+    },
+    {
+      "file": "translator.iy",
+      "name": "Translator",
+      "description": "This is a translator plugin",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 505,
+      "source": "plugin-store"
+    },
+    {
+      "file": "tronxchat.iy",
+      "name": "Tronx Chat Bypass",
+      "description": "Epic chat bypasser",
+      "commands": [],
+      "bytes": 352,
+      "source": "plugin-store"
+    },
+    {
+      "file": "tuff.iy",
+      "name": "tuff sigma",
+      "description": "67",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1385,
+      "source": "plugin-store"
+    },
+    {
+      "file": "TweenFlight.iy",
+      "name": "Tween Flight",
+      "description": "Let",
+      "commands": [
+        "Commands",
+        "vehicletweenfly",
+        "untweenfly"
+      ],
+      "bytes": 9567,
+      "source": "plugin-store"
+    },
+    {
+      "file": "tfly.iy",
+      "name": "Tween Fly",
+      "description": "Basically smooth flying",
+      "commands": [
+        "Commands",
+        "untfly"
+      ],
+      "bytes": 3697,
+      "source": "plugin-store"
+    },
+    {
+      "file": "tweentptool.iy",
+      "name": "tweentptool",
+      "description": "Teleports to the mouse position (bypasses some anticheats)",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1215,
+      "source": "plugin-store"
+    },
+    {
+      "file": "UFOc.iy",
+      "name": "UFO",
+      "description": "Control UFO",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 65803,
+      "source": "plugin-store"
+    },
+    {
+      "file": "IY_UIScaling.iy",
+      "name": "UI Scale for IY",
+      "description": "Adds a command to scale the Gui!",
+      "commands": [],
+      "bytes": 2785,
+      "source": "plugin-store"
+    },
+    {
+      "file": "UDTeleport.iy",
+      "name": "Ultimate Driving TP",
+      "description": "Lets you teleport with a car in UD",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1319,
+      "source": "plugin-store"
+    },
+    {
+      "file": "UnGod.iy",
+      "name": "UnGod",
+      "description": "",
+      "commands": [],
+      "bytes": 742,
+      "source": "plugin-store"
+    },
+    {
+      "file": "UnnamedESP.iy",
+      "name": "UnnamedESP",
+      "description": "Unnamed ESP for Synapse X",
+      "commands": [],
+      "bytes": 405,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Up.iy",
+      "name": "Up",
+      "description": "",
+      "commands": [],
+      "bytes": 415,
+      "source": "plugin-store"
+    },
+    {
+      "file": "usefulPlugin.iy",
+      "name": "UsefulPlugin",
+      "description": "bottom text",
+      "commands": [
+        "Commands",
+        "invis"
+      ],
+      "bytes": 1377,
+      "source": "plugin-store"
+    },
+    {
+      "file": "UselessFactNotification.iy",
+      "name": "Useless Facts",
+      "description": "Let",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 855,
+      "source": "plugin-store"
+    },
+    {
+      "file": "userinfo.iy",
+      "name": "User ID from / to Name",
+      "description": "Gets a user id from a provided name or gets a name from a user id.",
+      "commands": [],
+      "bytes": 1001,
+      "source": "plugin-store"
+    },
+    {
+      "file": "uwuify.iy",
+      "name": "uwuify (formerly cutestring)",
+      "description": "spices up your chat with cute uwus!!11~ (v1.1)",
+      "commands": [
+        "Commands",
+        "autouwuify",
+        "uwuifyFlag"
+      ],
+      "bytes": 6152,
+      "source": "plugin-store"
+    },
+    {
+      "file": "VaporizeD.iy",
+      "name": "Vaporize",
+      "description": "F***ng vaporizes your character with an explosion!",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 805,
+      "source": "plugin-store"
+    },
+    {
+      "file": "vc-crasher-signal.iy",
+      "name": "vc crasher",
+      "description": "crash people with vc",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 576,
+      "source": "plugin-store"
+    },
+    {
+      "file": "vehicleseat.iy",
+      "name": "Vehicle Seat",
+      "description": "Change your vehicle speed/torque (only works with vehicles using default roblox driving system)",
+      "commands": [
+        "Commands",
+        "vehicletorque"
+      ],
+      "bytes": 1851,
+      "source": "plugin-store"
+    },
+    {
+      "file": "viewtools.iy",
+      "name": "Viewtools",
+      "description": "View the amount of tools a player has",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1067,
+      "source": "plugin-store"
+    },
+    {
+      "file": "VisualSay.iy",
+      "name": "VisualChat",
+      "description": "Makes you be able to say veri bad things without getting tagged (but visual)",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 564,
+      "source": "plugin-store"
+    },
+    {
+      "file": "VoiceChatBypass.iy",
+      "name": "VoiceChat Bypass",
+      "description": "Bypasses VoiceChat, please unmute for the script to work",
+      "commands": [],
+      "bytes": 5397,
+      "source": "plugin-store"
+    },
+    {
+      "file": "vrmobile.iy",
+      "name": "vrmobile",
+      "description": "",
+      "commands": [],
+      "bytes": 481,
+      "source": "plugin-store"
+    },
+    {
+      "file": "walkfling.iy",
+      "name": "Walk Fling",
+      "description": "Flings anyone who touches you",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1435,
+      "source": "plugin-store"
+    },
+    {
+      "file": "ws2.iy",
+      "name": "Walkspeed",
+      "description": "allows you to change your walkspeed on games that typically don",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 1771,
+      "source": "plugin-store"
+    },
+    {
+      "file": "wallpaper.iy",
+      "name": "wallpaper",
+      "description": "",
+      "commands": [],
+      "bytes": 3320,
+      "source": "plugin-store"
+    },
+    {
+      "file": "WallRun.iy",
+      "name": "WallRun",
+      "description": "Allows you to run on walls! Press N to toggle",
+      "commands": [],
+      "bytes": 380,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Welder.iy",
+      "name": "Welder",
+      "description": "Weld yourself to anyone.",
+      "commands": [
+        "Commands",
+        "stand",
+        "attack",
+        "betterheadsit",
+        "betterbang",
+        "backpack"
+      ],
+      "bytes": 6281,
+      "source": "plugin-store"
+    },
+    {
+      "file": "WelderRemake.iy",
+      "name": "Welder",
+      "description": "Weld yourself to anyone or something.",
+      "commands": [
+        "Commands",
+        "weldp",
+        "weldcopyvelocity",
+        "stand",
+        "attack",
+        "betterheadsit"
+      ],
+      "bytes": 10740,
+      "source": "plugin-store"
+    },
+    {
+      "file": "WelderEx.iy",
+      "name": "WelderEx",
+      "description": "Modular FE Weld suite with chained commands.",
+      "commands": [
+        "glue",
+        "unglue",
+        "weld",
+        "reweld",
+        "unweld",
+        "wpreset"
+      ],
+      "bytes": 121522,
+      "source": "plugin-store"
+    },
+    {
+      "file": "wfcp.iy",
+      "name": "WFCP",
+      "description": "camera stuff i guess",
+      "commands": [
+        "Commands",
+        "hideacc",
+        "backview",
+        "worldmodelfp",
+        "frontview"
+      ],
+      "bytes": 10820,
+      "source": "plugin-store"
+    },
+    {
+      "file": "mynet.iy",
+      "name": "What is ur net",
+      "description": "Tell you your current net",
+      "commands": [
+        "Commands",
+        "mynetchat"
+      ],
+      "bytes": 872,
+      "source": "plugin-store"
+    },
+    {
+      "file": "whoisnet.iy",
+      "name": "Who is using network ownership",
+      "description": "Tell you who as a simulation radius supperior at 1000",
+      "commands": [
+        "Commands",
+        "whoisnetchat",
+        "simulation"
+      ],
+      "bytes": 1965,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Wishes.iy",
+      "name": "Wishes",
+      "description": "Wishes in a Nutshell",
+      "commands": [
+        "Commands",
+        "sex",
+        "unsex"
+      ],
+      "bytes": 967,
+      "source": "plugin-store"
+    },
+    {
+      "file": "Xtranim.iy",
+      "name": "Xtra Animation",
+      "description": "made by D7M",
+      "commands": [
+        "Commands",
+        "Punch",
+        "hug",
+        "sitdown",
+        "handsup",
+        "spank"
+      ],
+      "bytes": 14066,
+      "source": "plugin-store"
+    },
+    {
+      "file": "yeet.iy",
+      "name": "Yeet",
+      "description": "FE Yeet Gui",
+      "commands": [],
+      "bytes": 352,
+      "source": "plugin-store"
+    },
+    {
+      "file": "yesMommy.iy",
+      "name": "yesMommy",
+      "description": "mommy asmr as a plugin (MAAAP)",
+      "commands": [
+        "Commands",
+        "mommyCredit",
+        "mommyRandom",
+        "mommyVolume",
+        "mommyMambo",
+        "addTrack"
+      ],
+      "bytes": 23371,
+      "source": "plugin-store"
+    },
+    {
+      "file": "anguralwalk.iy",
+      "name": "You in space what",
+      "description": "yes",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 2835,
+      "source": "plugin-store"
+    },
+    {
+      "file": "yttd.iy",
+      "name": "Youtube Thumbnail Downloader",
+      "description": "Download Youtube Thumbnails.",
+      "commands": [
+        "Commands"
+      ],
+      "bytes": 964,
+      "source": "plugin-store"
+    },
+    {
+      "file": "aim.iy",
+      "name": "Zane",
+      "description": "Aimbot with various options such as team check, wall check, and movement prediction.",
+      "commands": [
+        "Commands",
+        "unaimbot",
+        "teamcheck",
+        "unteamcheck",
+        "wallcheck",
+        "unwallcheck"
+      ],
+      "bytes": 16893,
+      "source": "plugin-store"
+    },
+    {
+      "file": "CobaltFix.iy",
+      "name": "– Cobalt Fix –--",
+      "description": "Return Cobalt Script",
+      "commands": [
+        "Commands",
+        "copyfixedcobalt"
+      ],
+      "bytes": 1964,
+      "source": "plugin-store"
+    },
+    {
+      "file": "TeleportJump.iy",
+      "name": "– Teleport Jump –--",
+      "description": "Good Plugin For Teleport Jump",
+      "commands": [
+        "Commands",
+        "unteleportjump"
+      ],
+      "bytes": 2879,
+      "source": "plugin-store"
+    }
+  ]
+}

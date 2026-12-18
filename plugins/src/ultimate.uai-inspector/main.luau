@@ -205,7 +205,7 @@ end
 return Main
 
 end)()
-local Harness = HarnessFactory()
+local Harness = HarnessFactory.Main()
 
 local window, content = plugin:CreateWindow("UAI Harness", 440, 320)
 local Lib = plugin.Lib

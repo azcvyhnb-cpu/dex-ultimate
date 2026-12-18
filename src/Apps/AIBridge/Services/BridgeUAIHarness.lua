@@ -197,4 +197,4 @@ local function Main()
     end
     return Harness
 end
-return Main
+return { Main = Main }

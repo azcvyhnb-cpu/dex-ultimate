@@ -1,0 +1,17 @@
+[package]
+name = "dex-explorer-mcp"
+version = "2.4.0"
+edition = "2021"
+description = "Zero-dependency ultra-optimized ARM64/Desktop Rust MCP server for Dex Ultimate"
+license = "MIT"
+
+[[bin]]
+name = "dex-explorer-mcp"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true

@@ -69,7 +69,7 @@
       "author": "Dex Ultimate (Project UAI v4.2.2)",
       "description": "JSON repair (fences/trailing commas/Python literals/truncation), schema validation, token estimator & tool-pair repair.",
       "file": "dist/ultimate.uai-inspector.dexplugin",
-      "sourceBytes": 13428,
+      "sourceBytes": 13433,
       "startup": false
     }
   ]

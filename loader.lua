@@ -1,16 +1,15 @@
 --!strict
--- Dex Ultimate v1.0.0 Loader (https://github.com/azcvyhnb-cpu/dex-ultimate)
--- Includes:
---   • Base wooxps/dex-explorer (183 modules + React + LuauParser + Studio Properties)
---   • Native RuStudio XML (.rbxmx) Save-to-File (+ explicit .rbxm binary)
---   • BridgeUAIHarness (Project UAI v4.2.2 JSON repair, schema validation, token estimator & compaction)
---   • 7 auto-staged .dexplugin packages (Script Analysis, Luau Formatter, Color & Contrast,
---     Command Palette, Plugin Store 486 plugins, GotoNext, UAI Harness) -> dex-explorer/plugins/
---   • Delta Android WebSocket HTTP-Tunnel compatibility for dex-explorer-rust-mcp (ports 37400-37499)
+-- Dex Ultimate v1.1.0 Loader (https://github.com/azcvyhnb-cpu/dex-ultimate)
+-- Fixes & Upgrades in v1.1.0:
+--   • FIXED loading-screen hang (BridgeUAIHarness module contract `{ Main = Main }`)
+--   • Deferred plugin staging after Dex initializes (zero HTTP contention with FetchAPI/FetchRMD)
+--   • Explicit error reporting if compile/init fails (no silent splash freeze)
+--   • Native RuStudio XML (.rbxmx) Save-to-File + @UniversalSynSaveInstance XML defaults
+--   • Delta Android WebSocket HTTP-Tunnel compatibility for dex-explorer-rust-mcp v2.4.0 (ports 37400-37499)
 
 local HttpService = game:GetService("HttpService")
 local REPO = "azcvyhnb-cpu/dex-ultimate"
-local TAG = "v1.0.0"
+local TAG = "v1.1.0"
 local RELEASE_BASE = "https://github.com/" .. REPO .. "/releases/download/" .. TAG .. "/"
 local BUNDLE_URL = RELEASE_BASE .. "DexUltimate.lua"
 
@@ -110,17 +109,46 @@ local function installLocalTunnel()
 		fenv.request = tunneledRequest
 		fenv.http_request = tunneledRequest
 	end)
+	if type(syn) == "table" then pcall(function() syn.request = tunneledRequest end) end
+	if type(http) == "table" then pcall(function() http.request = tunneledRequest end) end
 end
 
-local function stageBuiltinPlugins()
+local function installRuStudioSaveDefaults()
+	local genv = (type(getgenv) == "function" and getgenv()) or _G
+	local origLoad = genv.__DEX_ULT_ORIG_LOADSTRING or loadstring
+	genv.__DEX_ULT_ORIG_LOADSTRING = origLoad
+	genv.loadstring = function(source, chunkName)
+		local fn, err = origLoad(source, chunkName)
+		if not fn or chunkName ~= "@UniversalSynSaveInstance" then
+			return fn, err
+		end
+		return function(...)
+			local ussi = fn(...)
+			if type(ussi) ~= "function" then
+				return ussi
+			end
+			return function(args)
+				local opts = type(args) == "table" and table.clone(args) or {}
+				if opts.Binary == nil then opts.Binary = false end
+				if opts.ReadMe == nil then opts.ReadMe = false end
+				if opts.IgnoreDefaultProperties == nil then opts.IgnoreDefaultProperties = true end
+				if opts.RemovePlayerCharacters == nil then opts.RemovePlayerCharacters = true end
+				if opts.NilInstances == nil then opts.NilInstances = false end
+				return ussi(opts)
+			end
+		end
+	end
+end
+
+local function stageBuiltinPluginsDeferred()
 	if type(writefile) ~= "function" then
 		return
 	end
-	if type(makefolder) == "function" then
-		pcall(makefolder, "dex-explorer")
-		pcall(makefolder, "dex-explorer/plugins")
-	end
-	task.spawn(function()
+	task.delay(3, function()
+		if type(makefolder) == "function" then
+			pcall(makefolder, "dex-explorer")
+			pcall(makefolder, "dex-explorer/plugins")
+		end
 		local added = 0
 		for _, fname in ipairs(PLUGINS) do
 			local dst = "dex-explorer/plugins/" .. fname
@@ -144,7 +172,7 @@ local function stageBuiltinPlugins()
 end
 
 installLocalTunnel()
-stageBuiltinPlugins()
+installRuStudioSaveDefaults()
 
 local cacheDir = "dex-ultimate"
 local cacheFile = cacheDir .. "/" .. TAG .. ".lua"
@@ -169,7 +197,18 @@ if not source then
 	end
 end
 
-local chunk, err = loadstring(source :: string, "@DexUltimate/" .. TAG)
-assert(chunk, "DexUltimate compile error: " .. tostring(err))
-print("[DexUltimate " .. TAG .. "] Loaded! 183 modules + RuStudio XML + UAI Harness + 7 plugins staged.")
-return chunk()
+local chunk, compileErr = loadstring(source :: string, "@DexUltimate/" .. TAG)
+assert(chunk, "DexUltimate compile error: " .. tostring(compileErr))
+
+stageBuiltinPluginsDeferred()
+
+local okRun, ret = xpcall(chunk, function(e)
+	return debug.traceback(tostring(e), 2)
+end)
+if not okRun then
+	warn("[DexUltimate " .. TAG .. "] Runtime error during init:\n" .. tostring(ret))
+	error("[DexUltimate] Init failed: " .. tostring(ret), 0)
+end
+print("[DexUltimate " .. TAG .. "] Ready! (183 modules + RuStudio XML + UAI Harness + 7 plugins staged)")
+return ret
+LUA
